@@ -63,7 +63,7 @@ Serve para conta pessoal. No Claude, vale também a gratuita. A instalação é 
 **No Claude**
 
 1. Em **Configurações**, **Recursos**, ligue **Execução de código e criação de arquivos**.
-2. Abra **Plugins**, **Adicionar**, **Fazer upload do plugin** e escolha o arquivo baixado, sem extrair. Se você ainda vê **Personalizar** no menu, entre em **Habilidades**, clique em **+** e em **Criar habilidade**.
+2. Abra **Plugins**, **Adicionar**, **Fazer upload do plugin** e escolha o arquivo baixado, sem extrair. Se você ainda vê **Personalizar** no menu, entre em **Habilidades**, clique em **+**, em **Criar habilidade** e em **Fazer upload de uma habilidade**.
 3. Peça normalmente: "a cliente pediu orçamento e sumiu, o que eu mando?".
 
 **No Gemini** (a partir de 18 anos)
@@ -106,7 +106,7 @@ Ela pergunta antes. Quem responde aqui é o Paulo, que lava cortinas:
 
 | A skill pergunta | O Paulo responde |
 |---|---|
-| O que você vende, e qual foi o valor do orçamento? | Lavagem de cortina em casa. A da sala sai por R$ 180. |
+| O que você vende, e qual foi o valor do orçamento? | Lavagem de cortina em casa. A da sala sai por R$&nbsp;180. |
 | O que aconteceu até agora? | A Renata perguntou se a cortina encolhe. Eu disse que não, porque lavo a seco e no próprio trilho. Passei o preço e faz três dias que ela não responde. |
 | O que você quer que ela faça agora? | Escolher o dia. |
 | O que você pode oferecer, e o que não pode? | Tenho terça à tarde e sexta de manhã. Não dou desconto, mas divido em duas vezes. |

@@ -28,10 +28,10 @@ Use este modelo. Troque os exemplos por outros do ramo dela.
 > 3. **O que você quer que a pessoa faça agora?** Ex.: "marcar o dia", "pagar o sinal no Pix".
 > 4. **O que você pode oferecer, e o que não pode?** Ex.: "parcelo em 3 vezes, não dou desconto".
 
-Ajuste a entrevista ao caso:
+Ajuste a entrevista ao caso, sempre com três a cinco perguntas:
 
 - **Reclamação ou cliente irritado:** troque as perguntas 3 e 4 por "O que aconteceu de verdade?" e "O que você já fez e o que pode oferecer para compensar?".
-- **Respostas prontas para a loja:** pergunte o que vende e os preços principais; horário, endereço ou área atendida, formas de pagamento e prazo; as perguntas que mais chegam; e como a pessoa fala com o cliente.
+- **Respostas prontas para a loja:** são cinco. 1. O que você vende, e quais são os preços principais? 2. Qual é o horário e o endereço, e como o cliente paga e recebe? 3. O que mais perguntam? 4. O que você pode oferecer, e o que não pode? 5. Como você fala com o cliente?
 - Se o pedido já respondeu uma pergunta, tire-a da lista. Fica sempre a do que pode e do que não pode oferecer.
 - Se a pessoa voltar com a resposta do cliente ("ela disse que…"), não repita a entrevista. Entregue a próxima mensagem e a reação mais provável.
 - Só não há entrevista em dois casos: alguém relata emergência de saúde, ou a pessoa pediu para não perguntar. No segundo, escreva com o que há e diga em uma linha o que supôs.
