@@ -63,24 +63,24 @@ Entregue de 12 a 15 títulos e quatro descrições, para preencher todos os camp
 É o único texto que pode ser longo. Cada bloco responde a uma pergunta, nesta ordem:
 
 1. **Título:** a situação do cliente, com as palavras dele. Sem "transforme".
-2. **Resumo:** uma ou duas linhas com o que a pessoa leva, o que já está incluído e quando começa. Quem só lê o topo já sabe se é para ela.
+2. **Resumo:** uma ou duas linhas com o que a pessoa leva e o que já está incluído. Quem só lê o topo já sabe se é para ela.
 3. **Primeiro pedido:** uma linha, com o canal.
-4. **Conversa:** duas ou três frases com quem vive aquilo. Diga o que ele sente e o que muda. O limite que ajuda o cliente entra aqui, como a turma pequena.
+4. **Conversa:** de três a cinco frases. Comece pela cena que o cliente vive, diga o medo com as palavras dele e mostre, com um fato seu, por que aqui é diferente. A turma pequena entra aqui. É a parte que vende, e não pode parecer ficha.
 5. **Prova:** o depoimento mais forte, com o nome autorizado.
 6. **Quem faz:** duas ou três frases, em primeira pessoa, com o nome, o tempo de ofício e o que a pessoa contou do seu jeito de trabalhar.
-7. **Como funciona:** uma lista com rótulo, fácil de achar no celular: quando, duração, onde, o que está incluído, preço, pagamento.
+7. **Como funciona:** uma lista com rótulo, fácil de achar no celular: início, horário, duração, onde, preço, pagamento. O que o topo já disse não volta aqui.
 8. **Dúvidas:** só as que o texto ainda não respondeu. Quase sempre, nenhuma.
 9. **Pedido final:** diga o que a pessoa escreve na mensagem e o que acontece depois.
 
-Fora do resumo, cada fato aparece uma vez. Pule o bloco para o qual não há fato. Página curta e verdadeira vende mais que página cheia de vento.
+Cada fato aparece uma vez. Pule o bloco para o qual não há fato. Página curta e verdadeira vende mais que página cheia de vento.
 
 > **Você nunca aprendeu a nadar e acha que passou da idade?**
 >
-> Aula para adulto que começa do zero, com o professor dentro da água. A touca e a prancha estão incluídas. Turma nova em 3 de agosto.
+> Aula para adulto que começa do zero, com o professor dentro da água. A touca e a prancha estão incluídas.
 >
 > **Me chame no WhatsApp e venha ver uma aula.**
 >
-> Aqui todo mundo começa igual: em pé, na parte rasa, com a água na cintura. Ninguém vai pedir para você pular. São quatro alunos por vez, então eu fico na água, do seu lado.
+> Você fica na beira olhando os outros e inventa uma desculpa para não entrar. Muita gente chega aqui assim. Todo mundo começa em pé, na parte rasa, com a água na cintura, e ninguém vai pedir para você pular. São quatro alunos por vez, então eu fico do seu lado.
 >
 > "Fui com 58 anos e hoje atravesso a piscina." (Dalva, aluna)
 >
@@ -88,9 +88,10 @@ Fora do resumo, cada fato aparece uma vez. Pule o bloco para o qual não há fat
 > Meu nome é [seu nome]. Dou aula de natação há 15 anos, só para adulto, e já recebi gente que não entrava nem na parte rasa.
 >
 > **Como funciona**
-> - Quando: terça e quinta, às 19h
+> - Início: 3 de agosto
+> - Horário: terça e quinta, às 19h
 > - Onde: piscina do Boa Vista
-> - Duração: duas aulas por semana, de 50 minutos
+> - Duração: 50 minutos
 > - Preço: R$ 220 por mês, no Pix ou no cartão
 >
 > **Mande "quero nadar" no WhatsApp.** Eu respondo com o dia da aula de visita.
