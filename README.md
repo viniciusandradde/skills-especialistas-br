@@ -4,7 +4,7 @@ Copie um texto, cole no chat e a IA passa a trabalhar como um especialista em ve
 
 Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece é "habilidade". As deste projeto foram pensadas para quem atende no WhatsApp, recebe por Pix, grava vídeo com o celular, dá aula ou cuida do próprio negócio.
 
-> **Em construção.** As skills saem de duas em duas, e cada uma só entra depois de testada. Abaixo do nome aparece a situação: pronta, próxima ou na fila. Enquanto uma skill não fica pronta, o nome dela leva à ficha com o que ela vai perguntar e entregar.
+> **Em construção.** Nenhuma skill está pronta ainda. Elas saem de duas em duas, e cada uma só entra depois de testada. Abaixo do nome aparece a situação: pronta, próxima ou na fila. Enquanto uma skill não fica pronta, o nome dela leva à ficha com o que ela vai perguntar e entregar.
 
 ## Escolha a sua
 
