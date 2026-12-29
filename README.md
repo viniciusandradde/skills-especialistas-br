@@ -4,7 +4,7 @@ Copie um texto, cole no chat e a IA passa a trabalhar como um especialista em ve
 
 Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece é "habilidade". As deste projeto foram pensadas para quem atende no WhatsApp, recebe por Pix, grava vídeo com o celular, dá aula ou cuida do próprio negócio.
 
-> **Em construção.** Nenhuma skill está pronta ainda. Elas saem de duas em duas, e cada uma só entra depois de testada. Abaixo do nome aparece a situação: pronta, próxima ou na fila. Enquanto uma skill não fica pronta, o nome dela leva à ficha com o que ela vai perguntar e entregar.
+> **Duas das 11 já estão prontas.** As outras saem de duas em duas, e cada uma só entra depois de testada. Abaixo do nome aparece a situação: pronta, próxima ou na fila. Enquanto uma skill não fica pronta, o nome dela leva à ficha com o que ela vai perguntar e entregar.
 
 ## Escolha a sua
 
@@ -12,8 +12,8 @@ Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece 
 
 | Skill | Quando usar e para quem serve |
 |---|---|
-| [copywriter-ofertas](docs/plano-do-catalogo.md#copywriter-ofertas)<br>Na fila | Você precisa vender em um texto: página, anúncio, bio ou panfleto.<br>*Para pequenos negócios, autônomos e profissionais de marketing.* |
-| [atendimento-vendas-whatsapp](docs/plano-do-catalogo.md#atendimento-vendas-whatsapp)<br>Próxima | O cliente perguntou o preço e sumiu, achou caro ou ficou de pensar.<br>*Para lojas, prestadores de serviço, clínicas e vendedores.* |
+| [copywriter-ofertas](docs/plano-do-catalogo.md#copywriter-ofertas)<br>Próxima | Você precisa vender em um texto: página, anúncio, bio ou panfleto.<br>*Para pequenos negócios, autônomos e profissionais de marketing.* |
+| [atendimento-vendas-whatsapp](skills/atendimento-vendas-whatsapp/USO-NO-CHAT.md)<br>**Pronta** | O cliente perguntou o preço e sumiu, achou caro ou ficou de pensar.<br>*Para lojas, prestadores de serviço, clínicas e vendedores.* |
 | [analista-trafego-pago](docs/plano-do-catalogo.md#analista-trafego-pago)<br>Na fila | Você paga anúncio e não sabe se está dando retorno.<br>*Para quem anuncia no Instagram, no Facebook ou no Google.* |
 | [seo-negocios-locais](docs/plano-do-catalogo.md#seo-negocios-locais)<br>Na fila | Ninguém da sua cidade acha o seu negócio no Google.<br>*Para comércio, serviços e consultórios de bairro.* |
 
@@ -21,9 +21,9 @@ Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece 
 
 | Skill | Quando usar e para quem serve |
 |---|---|
-| [roteirista-videos-curtos](docs/plano-do-catalogo.md#roteirista-videos-curtos)<br>Na fila | Você tem a ideia do vídeo e trava na hora de gravar.<br>*Para quem publica Reels, TikTok ou Shorts.* |
+| [roteirista-videos-curtos](docs/plano-do-catalogo.md#roteirista-videos-curtos)<br>Próxima | Você tem a ideia do vídeo e trava na hora de gravar.<br>*Para quem publica Reels, TikTok ou Shorts.* |
 | [estrategista-youtube](docs/plano-do-catalogo.md#estrategista-youtube)<br>Na fila | O vídeo aparece para muita gente e quase ninguém clica.<br>*Para criadores, professores e empresas com canal.* |
-| [humanizador-ptbr](docs/plano-do-catalogo.md#humanizador-ptbr)<br>Próxima | O texto ficou com cara de robô.<br>*Para quem usa IA para escrever post, e-mail, proposta ou artigo.* |
+| [humanizador-ptbr](skills/humanizador-ptbr/USO-NO-CHAT.md)<br>**Pronta** | O texto ficou com cara de robô.<br>*Para quem usa IA para escrever post, e-mail, proposta ou artigo.* |
 
 ### Negócios, finanças e gestão
 
@@ -50,6 +50,29 @@ Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece 
 Ela faz de três a cinco perguntas curtas, já com exemplos de resposta. Responda do seu jeito, como em uma conversa. Se não souber alguma, escreva "não sei" e ela segue.
 
 Funciona no celular e no computador, também na versão gratuita. Para tratar de outro assunto, abra uma conversa nova e cole de novo.
+
+### Guardada no Claude ou no Gemini: sem colar toda vez
+
+Serve para conta pessoal. No Claude, vale também a gratuita. A instalação é no computador, e o primeiro passo é baixar o arquivo da skill:
+
+| Skill | Arquivo |
+|---|---|
+| humanizador-ptbr | [baixar](https://github.com/viniciusandradde/skills-especialistas-br/releases/latest/download/humanizador-ptbr.zip) |
+| atendimento-vendas-whatsapp | [baixar](https://github.com/viniciusandradde/skills-especialistas-br/releases/latest/download/atendimento-vendas-whatsapp.zip) |
+
+**No Claude**
+
+1. Em **Configurações**, **Recursos**, ligue **Execução de código e criação de arquivos**.
+2. Abra **Plugins**, **Adicionar**, **Fazer upload do plugin** e escolha o arquivo baixado, sem extrair. Se você ainda vê **Personalizar** no menu, entre em **Habilidades**, clique em **+** e em **Criar habilidade**.
+3. Peça normalmente: "a cliente pediu orçamento e sumiu, o que eu mando?".
+
+**No Gemini** (a partir de 18 anos)
+
+1. Extraia o arquivo baixado. Vai aparecer uma pasta com o nome da skill.
+2. Em gemini.google.com, abra **Personalizar**, **Habilidades**, **Criar**, **Fazer upload** e escolha a pasta.
+3. Clique em **Criar**. Em qualquer conversa, digite `/` e escolha a skill.
+
+Nomes dos menus conferidos em 29/12/2026 na ajuda do [Claude](https://support.claude.com/pt/articles/12512180) e do [Gemini](https://support.google.com/gemini/answer/17094296?hl=pt-BR). No ChatGPT, a ajuda oficial só cita planos de empresa, saúde e ensino: nos outros, use o copiar e colar.
 
 ### Com um comando: opção rápida
 

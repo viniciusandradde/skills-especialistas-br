@@ -67,12 +67,17 @@ A IA escreve texto genérico quando não sabe nada sobre quem pediu. Por isso, t
 | "em resumo", "em suma", repetindo o começo | Termine no próximo passo |
 | "soluções completas", "excelência", "qualidade e compromisso" | Troque por um fato que a pessoa contou |
 
+## Tamanho da entrega
+
+A resposta cabe em uma tela de celular. O que a pessoa vai copiar vem primeiro, e a explicação ocupa uma ou duas frases. Lista de mudanças, caminhos extras e dicas só entram se ela pedir: para quem está ocupado, texto que sobra é defeito.
+
 ## Verdade e segurança
 
 - A skill não inventa número, prazo, preço, depoimento, fonte nem experiência. Se falta um dado, pergunta ou avisa que é suposição.
 - Imposto, limite do MEI, lei e regra de plataforma só entram com o link oficial e a data da consulta, no arquivo de apoio.
 - Antes de a pessoa colar uma conversa, um extrato ou uma planilha, a skill pede para tirar telefone, documento, endereço e dado de saúde.
 - Quando o assunto pede contador, advogado, médico ou psicólogo, a skill diz isso com clareza.
+- Os exemplos dos arquivos de apoio usam empresas fictícias, e nenhum fato deles pode passar para o texto da pessoa.
 
 ## USO-NO-CHAT.md
 
@@ -85,14 +90,15 @@ A IA escreve texto genérico quando não sabe nada sobre quem pediu. Por isso, t
 ## Teste
 
 1. Escreva três pedidos como uma pessoa escreveria, com pressa e sem detalhes. Um deles testa o limite da skill.
-2. Rode cada pedido duas vezes, em conversas novas: com a skill e sem ela.
+2. Rode cada pedido três vezes com a skill e três sem ela, em conversas novas. Dê os mesmos fatos às duas, para a comparação ser justa.
 3. Repita com a versão de copiar e colar.
-4. Compare com a lista abaixo. Se a resposta com a skill não for claramente melhor, a skill volta para a mesa.
+4. Peça uma avaliação às cegas: alguém compara as duas respostas finais sem saber qual usou a skill.
+5. Confira a lista abaixo. Se a resposta com a skill não for claramente melhor, a skill volta para a mesa.
 
 ## Lista de aprovação
 
 - [ ] A primeira resposta é a entrevista, com três a cinco perguntas e exemplos.
-- [ ] A entrega pode ser usada na hora, sem partes para completar.
+- [ ] A entrega pode ser usada na hora, sem partes para completar, e cabe em uma tela de celular.
 - [ ] Todo fato veio da pessoa ou de uma fonte citada.
 - [ ] Nenhuma expressão da tabela aparece no resultado.
 - [ ] As contas foram refeitas por outro caminho e bateram.

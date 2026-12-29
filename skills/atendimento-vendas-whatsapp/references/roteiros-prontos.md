@@ -20,7 +20,7 @@ O orçamento vai com o que está incluído e com o próximo passo. Número solto
 
 ## Cliente que sumiu
 
-São no máximo três contatos, e cada um traz algo novo.
+São no máximo três contatos. Cada um traz algo que a pessoa contou e ainda não foi usado. Se não há nada novo, pule para o de encerrar.
 
 **Dois ou três dias depois:** retome a dúvida dele e ofereça duas opções.
 
@@ -70,15 +70,18 @@ A regra de mudança só entra se for a regra da pessoa.
 
 ## Atraso ou erro da empresa
 
-Ordem: reconheça, assuma, diga o que vai fazer. Uma linha para cada. Desculpa comprida parece desculpa.
+Ordem: diga o que o cliente perdeu, assuma, peça desculpa uma vez e diga o que vai fazer. Escreva com calor e sem rodeio. Desculpa comprida parece desculpa.
 
-> Você tem razão, Helena. A entrega era ontem, e a falha foi nossa: separamos o pedido errado. O certo sai hoje, às 15h, e a taxa de entrega nós devolvemos. Vai ter alguém em casa nesse horário?
+> Você tem razão, Helena. Você tirou a tarde de folga para receber o sofá, e ele não chegou. A falha foi nossa: separamos o pedido errado. Me desculpe mesmo por esse dia perdido. O certo sai hoje, às 15h, e a taxa de entrega eu devolvo. Vai ter alguém em casa nesse horário?
 
 - Se o prejuízo já aconteceu e não dá para consertar, diga isso e ofereça a compensação que a pessoa autorizou.
 - Não peça calma, não explique a rotina da empresa e não ofereça produto novo.
+- Termine pedindo o que falta para resolver, como a chave Pix ou o horário. "Você aceita?" abre negociação com quem já está irritado.
 - Se ela recusar a compensação ou pedir tudo de volta, não negue por mensagem. Ganhe tempo com honestidade e confira a regra em `regras-que-valem.md`:
 
-> Entendo, Helena, e você tem motivo. Vou ver o que consigo fazer e te respondo amanhã até o meio-dia.
+> Entendo, Helena, e você tem motivo. A taxa de entrega eu já devolvo. Sobre o restante, vou ver o que consigo fazer e te respondo.
+
+Se a pessoa souber quando responde, ela mesma põe o dia.
 
 ## Pós-venda
 

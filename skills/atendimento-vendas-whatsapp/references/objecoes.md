@@ -29,15 +29,15 @@ Os exemplos são de empresas fictícias. Copie o jeito, nunca os fatos.
 
 **O que costuma significar:** ele quer um motivo para ficar com você. Se já tivesse decidido, não teria voltado para contar.
 
-**O que ajuda:** comparar coisas iguais. Uma pergunta resolve: a outra oferta inclui o mesmo?
+**O que ajuda:** responder ao preço do outro já na primeira mensagem. Diga o que vale conferir naquela oferta e o que a sua inclui, em tom de quem ajuda a escolher.
 
-**Exemplo** (aula individual de violão por R$ 180 ao mês; a outra custa R$ 120)
+**Exemplo** (aula individual de violão por R$ 180 ao mês, em até duas vezes; a outra custa R$ 120)
 
-> Vale comparar mesmo, Bia. A de R$ 120 é individual ou em turma? A minha é só você, uma hora por semana, com as músicas que você escolher.
+> Vale comparar mesmo, Bia. Só confere se a de R$ 120 é individual, porque aula em turma costuma sair mais em conta. A minha é só você, uma hora por semana, com as músicas que você escolher, e dá para pagar em duas vezes. Quer começar na quinta?
 
-**Se for igual em tudo,** não brigue:
+**Se for igual em tudo,** não brigue e não elogie a oferta do outro. Diga o que só você tem e proponha o passo:
 
-> Então o preço está bom mesmo. Se quiser conhecer o meu jeito de ensinar antes de decidir, tenho um horário na quinta, às 19h.
+> Entendi. Aqui você escolhe as músicas desde a primeira aula, e o horário fica fixo. Se quiser fazer comigo, tenho quinta, às 19h.
 
 **Evite:** "o barato sai caro", "deve ser peça de segunda", pedir o nome do concorrente.
 

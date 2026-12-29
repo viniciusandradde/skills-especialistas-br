@@ -1,6 +1,6 @@
 # Plano do catálogo
 
-O que cada uma das 11 skills vai perguntar, fazer e entregar. As fichas foram escritas antes das skills, para que qualquer pessoa possa dizer se servem para a vida real. Se alguma não parece com a sua, [conte como seria](../CONTRIBUTING.md).
+O que cada uma das 11 skills pergunta, faz e entrega. As fichas são escritas antes das skills, para que qualquer pessoa possa dizer se servem para a vida real. Se alguma não parece com a sua, [conte como seria](../CONTRIBUTING.md).
 
 ## Ordem de criação
 
@@ -8,7 +8,7 @@ São duas por vez. Um lote só começa depois que o anterior foi testado e aprov
 
 | Lote | Skills | Por que nesta ordem |
 |---|---|---|
-| 1 | [humanizador-ptbr](#humanizador-ptbr) e [atendimento-vendas-whatsapp](#atendimento-vendas-whatsapp) | Tirar a cara de robô está entre os pedidos mais comuns, e o WhatsApp é onde o pequeno negócio vende. |
+| 1, pronto | [humanizador-ptbr](#humanizador-ptbr) e [atendimento-vendas-whatsapp](#atendimento-vendas-whatsapp) | Tirar a cara de robô está entre os pedidos mais comuns, e o WhatsApp é onde o pequeno negócio vende. |
 | 2 | [copywriter-ofertas](#copywriter-ofertas) e [roteirista-videos-curtos](#roteirista-videos-curtos) | Vídeo e marketing estão entre as áreas mais procuradas em skills. |
 | 3 | [cfo-de-bolso](#cfo-de-bolso) e [estrategista-apresentacoes](#estrategista-apresentacoes) | Quase não existe skill de finanças para pequeno negócio, e apresentação é muito pedida. |
 | 4 | [organizador-anti-sobrecarga](#organizador-anti-sobrecarga) e [professor-particular](#professor-particular) | Estudo é um dos usos mais procurados, e a rotina atinge todos os públicos. |
@@ -67,14 +67,14 @@ Cada lote passa por cinco etapas: escrever as duas skills completas, testar com 
 1. Identifica o momento do cliente: curioso, comparando, quase fechando, sumido ou já comprou.
 2. Escreve uma mensagem com um objetivo só e, no máximo, uma pergunta.
 3. Na objeção, mostra que entendeu, responde com um fato seu e propõe o próximo passo.
-4. Prepara a continuação: o que dizer se a pessoa responder "está caro", "vou pensar" ou não responder.
+4. Prepara o que vem logo depois: a reação mais provável e o silêncio.
 5. Define a hora de parar de insistir.
 
-**Você recebe:** mensagens curtas, prontas para copiar; a resposta para cada caminho da conversa; a última mensagem, que encerra com educação e deixa a porta aberta.
+**Você recebe:** a mensagem para mandar agora; a resposta para a reação mais provável; a última mensagem, que encerra com educação e deixa a porta aberta. Quando o cliente responder, é só colar a resposta dele e seguir. Também monta as respostas prontas da loja.
 
 **Ela nunca:** cria pressa falsa, como "últimas vagas"; oferece desconto ou prazo que você não autorizou; escreve textão; ajuda a mandar mensagem em massa para quem não pediu contato.
 
-**Material de apoio:** `objecoes.md` (está caro, vou pensar, preciso falar com alguém, achei mais barato, só queria saber o preço) e `roteiros-prontos.md` (primeira resposta, preço, sumiço, sinal no Pix, remarcação, pós-venda e reclamação).
+**Material de apoio:** `objecoes.md` (está caro, vou pensar, preciso falar com alguém, achei mais barato, só queria saber o preço), `roteiros-prontos.md` (primeira resposta, preço, sumiço, sinal no Pix, remarcação, pós-venda e reclamação) e `regras-que-valem.md` (direitos do cliente e regras do WhatsApp, com a fonte oficial).
 
 **Testes:** cliente que sumiu há três dias; cliente que achou mais barato em outro lugar; cliente irritado com um atraso.
 
@@ -222,7 +222,7 @@ Cada lote passa por cinco etapas: escrever as duas skills completas, testar com 
 4. Onde falta um fato, pergunta ou deixa a frase de fora.
 5. Lê como se fosse em voz alta. O que você não diria a um cliente, sai.
 
-**Você recebe:** o texto pronto para copiar; em até cinco linhas, o que mudou e por quê; os pontos em que um dado seu deixaria o texto mais forte.
+**Você recebe:** o texto pronto para copiar; em uma ou duas frases, a troca que mais pesou; uma pergunta, se faltar um dado que o leitor precisa para agir.
 
 **Ela nunca:** inventa número, história ou depoimento; muda o sentido; põe erro de propósito para parecer gente; promete enganar detector de IA.
 
