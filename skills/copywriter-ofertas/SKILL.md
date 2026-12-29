@@ -65,7 +65,7 @@ Confira em silêncio. Se algum item falhar, reescreva antes de mostrar.
 2. A primeira linha sozinha faz o cliente certo parar?
 3. Troque o nome da empresa pelo do concorrente. O texto continua verdadeiro? Então falta fato.
 4. Cabe no canal? Na bio, mire em 120 a 140 caracteres, contando espaços, porque o limite é 150.
-5. O que falta completar é só endereço, número ou nome, e está em uma linha própria?
+5. O que falta completar é só endereço, número, horário ou nome, e está em uma linha própria?
 6. Há um pedido só, e a pessoa sabe por onde atender?
 7. As datas batem com o dia da semana? Alguma cai em feriado, Carnaval, véspera ou emenda? Se cair, avise.
 8. No anúncio, quem vê só a imagem já sabe o que é, por quanto ou em quanto tempo, e como chamar?
@@ -74,7 +74,7 @@ Confira em silêncio. Se algum item falhar, reescreva antes de mostrar.
 
 ## Estilo
 
-Frases curtas, verbo no lugar de adjetivo, "você" no lugar de "o cliente". O tom é o da pessoa. Emoji, só se ela usa, e pouco. Sem negrito nem título em legenda, bio e mensagem, porque o aplicativo não mostra.
+Frases curtas, verbo no lugar de adjetivo, "você" no lugar de "o cliente". O tom é o da pessoa. Emoji, só se ela usa, e pouco. Sem negrito nem título em legenda e bio, porque o aplicativo não mostra.
 
 Palavras que não vendem: "transforme", "definitivo", "exclusivo", "revolucionário", "imperdível", "o melhor", "qualidade", "excelência", "sonho", "garanta já", "não perca".
 
