@@ -15,8 +15,9 @@ As empresas são fictícias. Use a estrutura e troque todos os fatos.
 > Chame no WhatsApp
 
 - Uma linha por informação.
+- O ofício aparece com a palavra que as pessoas procuram, como "chaveiro", e o pedido cita o canal, como "WhatsApp".
 - O endereço do link fica no campo próprio, e não no texto.
-- O campo **Nome** aparece na busca. Vale pôr o ofício e o lugar: "Beto | Chaveiro zona norte".
+- O campo **Nome** aparece na busca. Sugira sempre o que pôr nele, com o ofício e o lugar: "Beto | Chaveiro zona norte".
 
 ## Legenda de oferta e anúncio no Instagram ou no Facebook
 
@@ -24,17 +25,26 @@ As empresas são fictícias. Use a estrutura e troque todos os fatos.
 
 **Ordem:** situação do cliente · o que você oferece, com preço · prova ou jeito de fazer · dúvida respondida · onde fica · um pedido.
 
-**Na imagem:** uma frase de até 8 palavras, que se entende sem a legenda. "Vai viajar? Ele fica aqui."
+**Na imagem:** três linhas curtas, porque muita gente não abre a legenda. A frase que chama; o que é, com o número mais forte; como chamar.
+
+> Vai viajar? Ele fica aqui.
+> Hotel para cães · R$ 90 a diária
+> Chame no WhatsApp
+
+**Legenda:**
 
 > Viaja no feriado e ninguém pode ficar com o cachorro?
 >
 > Aqui ele tem dois passeios por dia, e você recebe fotos no WhatsApp. A diária é R$ 90. Traga a ração e a caminha dele.
 >
-> Para ele não estranhar, venha antes conhecer o espaço. Me chame no Direct e escolha o dia.
+> Para ele não estranhar, venha antes conhecer o espaço. Me chame no WhatsApp e escolha o dia.
+>
+> Onde: [endereço] · WhatsApp: [número]
 
 - Nada de asterisco, título ou lista com marcador.
 - Uma ou duas hashtags que alguém procuraria, como o serviço e a cidade, só se a pessoa informou a cidade.
-- A foto é do trabalho de verdade.
+- A foto é do trabalho de verdade, com uma coisa só em destaque. Diga qual: "ele dormindo na caminha, com a luz da janela".
+- Negócio de bairro alcança quem está perto. No impulsionamento, vale um raio curto em volta do endereço, e não a cidade inteira. Os vizinhos do ponto também indicam.
 
 ## Anúncio no Google
 
@@ -53,27 +63,32 @@ Entregue de seis a oito títulos e duas descrições, todos dentro do limite.
 É o único texto que pode ser longo. Cada bloco responde a uma pergunta, nesta ordem:
 
 1. **Título:** a situação do cliente ou o que ele leva. Sem "transforme".
-2. **Conversa:** duas ou três frases com quem vive aquilo. Diga o que ele sente e o que muda. É a parte que vende.
-3. **Prova:** o depoimento ou a foto mais forte, já aqui.
-4. **Primeiro pedido:** como falar com você.
-5. **O que você leva:** a lista concreta.
-6. **Como funciona:** formato, duração, data e lugar.
-7. **Quem faz:** duas linhas, em primeira pessoa.
-8. **Preço:** o valor, o que inclui e como pagar.
-9. **Dúvidas:** só as que o texto ainda não respondeu.
-10. **Pedido final:** o mesmo, com o próximo passo.
+2. **Resumo:** uma linha com o que é, com o que a pessoa sai, quando começa e onde. Quem só lê o topo já sabe se é para ela.
+3. **Conversa:** duas ou três frases com quem vive aquilo. Diga o que ele sente e o que muda. O limite que ajuda o cliente entra aqui, como a turma pequena.
+4. **Prova:** o depoimento ou a foto mais forte, já aqui.
+5. **Primeiro pedido:** como falar com você.
+6. **O que está incluído:** a lista concreta.
+7. **Como funciona:** formato, duração, horário e lugar.
+8. **Quem faz:** duas ou três frases, em primeira pessoa, com o nome, o tempo de ofício e o que a pessoa contou do seu jeito de trabalhar.
+9. **Preço:** o valor, o que inclui e como pagar.
+10. **Dúvidas:** só as que o texto ainda não respondeu.
+11. **Pedido final:** o mesmo, com o próximo passo.
 
 Cada fato aparece uma vez. Pule o bloco para o qual não há fato. Página curta e verdadeira vende mais que página cheia de vento.
 
 > **Você nunca aprendeu a nadar e acha que passou da idade?**
 >
-> Aqui todo mundo começa igual: em pé, na parte rasa, com a água na cintura. Ninguém vai pedir para você pular. Na primeira aula, você só põe o rosto na água, no seu tempo.
+> Natação para adulto que começa do zero, na piscina do Boa Vista. Turma nova em 3 de agosto.
+>
+> Aqui todo mundo começa igual: em pé, na parte rasa, com a água na cintura. Ninguém vai pedir para você pular. São quatro alunos por vez, então eu fico na água, do seu lado.
 >
 > "Fui com 58 anos e hoje atravesso a piscina." (Dalva, aluna)
 >
 > **Me chame no WhatsApp e venha ver uma aula.**
 >
-> **Como funciona:** duas aulas por semana, com no máximo quatro alunos, por R$ 220 ao mês.
+> **Quem ensina:** Meu nome é [seu nome]. Dou aula de natação há 15 anos, só para adulto, e já recebi gente que não entrava nem na parte rasa.
+>
+> **Quanto custa:** R$ 220 por mês, com duas aulas por semana.
 
 ## Panfleto e cartaz
 

@@ -18,6 +18,8 @@ Fala normal de conversa, com pausa para respirar:
 
 Leia em voz alta com o cronômetro. Se faltou ar, corte uma frase inteira. Se sobrou muito tempo, falta explicar o porquê. Cena demais vira trabalho para quem grava sozinho.
 
+Gravação da tela com digitação, silêncio para a pessoa repetir e gesto demorado gastam tempo sem fala: fique no número menor da faixa.
+
 Vídeo sem fala tem de 4 a 6 textos em 20 segundos, com até 7 palavras. Cada texto fica pelo menos dois segundos e traz uma informação nova.
 
 O Shorts aceita até três minutos ([Ajuda do YouTube](https://support.google.com/youtube/answer/15424877)). Caber não é motivo para usar tudo.

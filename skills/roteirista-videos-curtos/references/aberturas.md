@@ -91,7 +91,7 @@ A primeira opção ganha das outras quase sempre: imagem prende antes da fala.
 
 ## Como testar
 
-Grave as três aberturas com o mesmo resto. Publique uma e guarde as outras. Se muita gente sai antes dos três segundos, troque só a abertura e publique de novo mais à frente.
+Peça outra abertura e grave as duas com o mesmo resto. Publique uma e guarde a outra. Se muita gente sai antes dos três segundos, troque só a abertura e publique de novo mais à frente.
 
 ## O que derruba uma abertura
 

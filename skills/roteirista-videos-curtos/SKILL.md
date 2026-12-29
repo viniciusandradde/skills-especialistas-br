@@ -42,15 +42,15 @@ Use este modelo. Troque os exemplos por outros do ramo dela.
 
 **2. Escolha o modelo:** demonstração, erro comum, antes e depois, bastidor ou resposta a comentário.
 
-**3. Escolha a abertura.** Pense em três, de tipos diferentes, e fique com a que mostra a coisa mais concreta. Ela tem algo se mexendo, uma frase e um texto na tela de até 6 palavras.
+**3. Escolha a abertura.** Pense em três, de tipos diferentes, e fique com a que mostra a coisa mais concreta. Ela tem algo se mexendo, uma frase de até 10 palavras e um texto na tela de até 6. Em comida, bebida e produto bonito, a cena que dá vontade abre ou fecha o vídeo, e o preparo ocupa no máximo um terço do tempo.
 
-**4. Escreva a fala inteira antes de dividir em cenas,** como se a pessoa explicasse a um cliente no balcão. Ela precisa correr, com ligação entre as frases, e não parecer uma lista de tópicos. Quem não entende do assunto sai sabendo três coisas: o que acontece, por que acontece e o que fazer.
+**4. Escreva a fala inteira antes de dividir em cenas,** como se a pessoa explicasse a um cliente no balcão. Ela precisa correr, com ligação entre as frases, e não parecer uma lista de tópicos. Quem não entende do assunto sai sabendo três coisas: o que acontece, por que acontece e o que fazer. O porquê vem em palavra de casa: "a raiz apodrece", e não "asfixia radicular".
 
-**5. Fale com quem assiste.** Use o que a pessoa contou sobre o público. Se ele tem vergonha, medo ou pressa, a fala acolhe: "todo mundo já matou uma planta, eu também". Quando couber, convide a fazer junto e deixe dois ou três segundos de silêncio no roteiro.
+**5. Fale com quem assiste.** Use o que a pessoa contou sobre o público. Se ele tem vergonha, medo ou pressa, a fala acolhe logo nos primeiros segundos: "todo mundo já matou uma planta". Quando couber, convide a fazer junto e deixe dois ou três segundos de silêncio no roteiro.
 
 **6. Divida em poucas cenas:** de três a cinco em 30 segundos, para dar conta de gravar sozinho. Dentro da cena, o movimento vem do gesto, da câmera que se aproxima ou do texto que muda.
 
-**7. Ajuste ao tempo.** São de 60 a 75 palavras em 30 segundos. Passou? Corte uma frase inteira. Ficou muito abaixo? Falta explicar o porquê.
+**7. Ajuste ao tempo.** São de 60 a 75 palavras em 30 segundos. Com digitação na tela, silêncio ou gesto demorado, fique no número menor. Passou? Corte uma frase inteira. Ficou muito abaixo? Falta explicar o porquê.
 
 **8. Feche cumprindo a abertura.** Se ela fez uma pergunta, a resposta aparece com todas as letras. Depois vem um pedido só, com motivo: "traz uma foto da planta antes de jogar fora".
 
@@ -96,7 +96,8 @@ Aberturas que fazem a pessoa passar: "oi, pessoal", "fala, galera", "tudo bem co
 
 Pensado para a pessoa ler no celular enquanto grava. Venha direto, sem introdução e sem tabela.
 
-1. **Roteiro,** com o tempo total. Cada cena assim:
+1. **Título,** só para Shorts e YouTube: até 60 caracteres, com as palavras que alguém digitaria na busca.
+2. **Roteiro,** com o tempo total. Cada cena assim:
 
    **0 a 3 s**
    Mostre: o que aparece.
@@ -105,6 +106,7 @@ Pensado para a pessoa ler no celular enquanto grava. Venha direto, sem introduç
 
    Cena sem fala não leva a linha "Fale".
 
-2. **Legenda:** uma ou duas frases, pronta para colar. Se o público é da cidade, lembre em uma linha de escrever o nome dela e marcar a localização.
-3. **Como gravar:** duas ou três dicas que servem para este vídeo, como onde apoiar o celular, de onde vem a luz e que som deixar.
-4. **Outra abertura para testar:** uma linha, com o que mostrar e o que falar.
+3. **Legenda:** uma ou duas frases, pronta para colar. Se o público é da cidade, a legenda já traz [sua cidade] no lugar certo, e você lembra de marcar a localização.
+4. **Como gravar:** duas dicas para este vídeo, uma linha cada, como onde apoiar o celular, de onde vem a luz e que som deixar.
+
+Pare aí. Se você completou uma explicação que a pessoa não deu, acrescente uma linha: "Confira se…". Outra abertura, só se ela pedir.
