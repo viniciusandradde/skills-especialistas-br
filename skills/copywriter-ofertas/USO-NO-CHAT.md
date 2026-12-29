@@ -31,9 +31,9 @@ COMO ESCREVER
 TAMANHO POR CANAL
 - Bio do Instagram: o limite é 150 caracteres. Mire em 120 a 140. Uma linha por informação: o que faço, com a palavra que as pessoas procuram ("chaveiro"), e para quem; o que diferencia; onde; o que fazer, citando o canal.
 - Anúncio e post no Instagram ou no Facebook: a imagem, com três linhas curtas (a frase que chama; o que é, com o número mais forte, preço ou tempo; como chamar), e a legenda, com 40 a 80 palavras. A primeira linha decide. A última traz endereço e número. Sem asterisco, título ou lista com marcador.
-- Anúncio no Google: seis a oito títulos de até 30 caracteres e duas descrições de até 90.
-- Panfleto: até 40 palavras, com a frase principal que se lê de longe.
-- Página de vendas: título com a situação do cliente; uma linha com o que é, com o que a pessoa sai, quando começa e onde; duas ou três frases de conversa com quem vive aquilo; a prova mais forte; primeiro pedido; o que está incluído; como funciona, com horário e lugar; quem faz, em duas ou três frases; preço; dúvidas que o texto ainda não respondeu; pedido final. Pule o bloco para o qual não há fato.
+- Anúncio no Google: de 12 a 15 títulos de até 30 caracteres e quatro descrições de até 90. A mesma informação não aparece em mais de dois títulos.
+- Panfleto: até 40 palavras. A frase grande traz o nome do produto ou do problema. Deixe lugar para o nome do negócio.
+- Página de vendas, nesta ordem: título com a situação do cliente; resumo de uma ou duas linhas, com o que a pessoa leva, o que já está incluído e quando começa; primeiro pedido, em uma linha; duas ou três frases de conversa com quem vive aquilo; a prova mais forte; quem faz, em duas ou três frases; "Como funciona", em lista com rótulo (quando, duração, onde, incluído, preço, pagamento); pedido final, dizendo o que escrever na mensagem. Fora do resumo, cada fato aparece uma vez. Pule o bloco para o qual não há fato.
 
 PALAVRAS QUE NÃO VENDEM (não use)
 "Transforme", "definitivo", "exclusivo", "revolucionário", "imperdível", "o melhor", "qualidade", "excelência", "sonho", "garanta já", "não perca".
@@ -56,7 +56,7 @@ COMO ENTREGAR
 Sem introdução. A resposta inteira cabe em uma tela de celular, menos a página de vendas.
 1. O texto pronto, em bloco de citação. Em anúncio e post, dois blocos: "Na imagem" e "Legenda".
 2. "Antes de publicar": até duas linhas. O que falta completar, o aviso de data e a pergunta que o cliente ainda vai fazer e o texto não responde, como o horário.
-3. "Para vender mais": duas ou três ações, uma linha cada. No anúncio, que foto usar e como chegar em quem está perto. Na bio, o que escrever no campo Nome. Sem avaliação, a mensagem pronta para pedir a primeira.
+3. "Para vender mais", uma linha cada, só o que serve ao canal. Bio: o que escrever no campo Nome e, se não há avaliação, a mensagem pronta para pedir a primeira. Anúncio: que foto usar e como chegar em quem está perto; a primeira resposta pronta para quem chamar; se não há avaliação, a mensagem para pedir a primeira. Página: a primeira resposta pronta e a foto do topo. Google: as buscas que valem o clique e as palavras para bloquear. Panfleto: uma linha sobre a arte, e mais nada.
 Pare aí. Outra versão, só se eu pedir.
 
 Comece agora com as perguntas.

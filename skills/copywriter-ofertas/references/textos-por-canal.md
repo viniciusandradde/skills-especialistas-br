@@ -56,51 +56,56 @@ Quem procura já sabe o que quer. Repita o que a pessoa digitou e responda.
 >
 > Descrição: Porta trancada ou chave quebrada? Diga o endereço e receba o valor pelo WhatsApp.
 
-Entregue de seis a oito títulos e duas descrições, todos dentro do limite.
+Entregue de 12 a 15 títulos e quatro descrições, para preencher todos os campos. Varie o assunto: o problema como a pessoa digita, o serviço, o lugar, o prazo, o preço, a prova e o pedido para ligar. A mesma informação não aparece em mais de dois títulos. Confira o tamanho de cada um.
 
 ## Página de vendas
 
 É o único texto que pode ser longo. Cada bloco responde a uma pergunta, nesta ordem:
 
-1. **Título:** a situação do cliente ou o que ele leva. Sem "transforme".
-2. **Resumo:** uma linha com o que é, com o que a pessoa sai, quando começa e onde. Quem só lê o topo já sabe se é para ela.
-3. **Conversa:** duas ou três frases com quem vive aquilo. Diga o que ele sente e o que muda. O limite que ajuda o cliente entra aqui, como a turma pequena.
-4. **Prova:** o depoimento ou a foto mais forte, já aqui.
-5. **Primeiro pedido:** como falar com você.
-6. **O que está incluído:** a lista concreta.
-7. **Como funciona:** formato, duração, horário e lugar.
-8. **Quem faz:** duas ou três frases, em primeira pessoa, com o nome, o tempo de ofício e o que a pessoa contou do seu jeito de trabalhar.
-9. **Preço:** o valor, o que inclui e como pagar.
-10. **Dúvidas:** só as que o texto ainda não respondeu.
-11. **Pedido final:** o mesmo, com o próximo passo.
+1. **Título:** a situação do cliente, com as palavras dele. Sem "transforme".
+2. **Resumo:** uma ou duas linhas com o que a pessoa leva, o que já está incluído e quando começa. Quem só lê o topo já sabe se é para ela.
+3. **Primeiro pedido:** uma linha, com o canal.
+4. **Conversa:** duas ou três frases com quem vive aquilo. Diga o que ele sente e o que muda. O limite que ajuda o cliente entra aqui, como a turma pequena.
+5. **Prova:** o depoimento mais forte, com o nome autorizado.
+6. **Quem faz:** duas ou três frases, em primeira pessoa, com o nome, o tempo de ofício e o que a pessoa contou do seu jeito de trabalhar.
+7. **Como funciona:** uma lista com rótulo, fácil de achar no celular: quando, duração, onde, o que está incluído, preço, pagamento.
+8. **Dúvidas:** só as que o texto ainda não respondeu. Quase sempre, nenhuma.
+9. **Pedido final:** diga o que a pessoa escreve na mensagem e o que acontece depois.
 
-Cada fato aparece uma vez. Pule o bloco para o qual não há fato. Página curta e verdadeira vende mais que página cheia de vento.
+Fora do resumo, cada fato aparece uma vez. Pule o bloco para o qual não há fato. Página curta e verdadeira vende mais que página cheia de vento.
 
 > **Você nunca aprendeu a nadar e acha que passou da idade?**
 >
-> Natação para adulto que começa do zero, na piscina do Boa Vista. Turma nova em 3 de agosto.
+> Aula para adulto que começa do zero, com o professor dentro da água. A touca e a prancha estão incluídas. Turma nova em 3 de agosto.
+>
+> **Me chame no WhatsApp e venha ver uma aula.**
 >
 > Aqui todo mundo começa igual: em pé, na parte rasa, com a água na cintura. Ninguém vai pedir para você pular. São quatro alunos por vez, então eu fico na água, do seu lado.
 >
 > "Fui com 58 anos e hoje atravesso a piscina." (Dalva, aluna)
 >
-> **Me chame no WhatsApp e venha ver uma aula.**
+> **Quem ensina**
+> Meu nome é [seu nome]. Dou aula de natação há 15 anos, só para adulto, e já recebi gente que não entrava nem na parte rasa.
 >
-> **Quem ensina:** Meu nome é [seu nome]. Dou aula de natação há 15 anos, só para adulto, e já recebi gente que não entrava nem na parte rasa.
+> **Como funciona**
+> - Quando: terça e quinta, às 19h
+> - Onde: piscina do Boa Vista
+> - Duração: duas aulas por semana, de 50 minutos
+> - Preço: R$ 220 por mês, no Pix ou no cartão
 >
-> **Quanto custa:** R$ 220 por mês, com duas aulas por semana.
+> **Mande "quero nadar" no WhatsApp.** Eu respondo com o dia da aula de visita.
 
 ## Panfleto e cartaz
 
 **Tamanho:** a frase principal se lê a dois metros. No total, até 40 palavras.
 
-**Ordem:** o serviço · três fatos · como chamar.
+**Ordem:** a frase grande, com o nome do produto ou do problema · três fatos · como chamar · o nome do negócio.
 
 > **Goteira? Eu acho e mostro para você antes de consertar.**
 >
 > Telha de barro e fibrocimento. Visita por R$ 60, que entra no serviço. Você aprova o valor antes.
 
-O telefone vai grande, na arte. Avise a pessoa de que falta colocá-lo.
+O telefone vai grande, na arte. Sem foto boa, a arte é só de letras: fundo de uma cor, a frase e o número bem grandes. Não acrescente outras dicas de venda.
 
 ## Mensagem de divulgação
 

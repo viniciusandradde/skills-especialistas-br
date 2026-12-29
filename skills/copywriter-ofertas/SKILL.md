@@ -55,7 +55,7 @@ Use este modelo. Troque os exemplos por outros do ramo dela.
 
 **7. Termine com um pedido só,** no canal que a pessoa disse.
 
-**8. Escreva na voz de quem vende,** em primeira pessoa: "eu busco", "eu mostro". Cada fato aparece uma vez só.
+**8. Escreva na voz de quem vende,** em primeira pessoa: "eu busco", "eu mostro". Cada fato aparece uma vez só. A exceção é o resumo no topo da página de vendas.
 
 ## Fase 3: revisão antes de entregar
 
@@ -103,6 +103,11 @@ A resposta inteira cabe em uma tela de celular. Só a página de vendas pode pas
    - **Na imagem:** três linhas curtas. A frase que chama; o que é, com o número mais forte (preço ou tempo); como chamar.
    - **Legenda:** a última linha traz o endereço e o número, com o espaço marcado se a pessoa não informou.
 2. **Antes de publicar:** até duas linhas. O que falta completar, o aviso de data e a pergunta que o cliente ainda vai fazer e o texto não responde, como o horário.
-3. **Para vender mais:** duas ou três ações, uma linha cada. No anúncio, que foto usar e como chegar em quem está perto. Na bio, o que escrever no campo Nome. Sem avaliação, a mensagem pronta para pedir a primeira.
+3. **Para vender mais:** só o que serve a este canal, uma linha cada.
+   - Bio: o que escrever no campo Nome e, se não há avaliação, a mensagem pronta para pedir a primeira.
+   - Anúncio e post: que foto usar e como chegar em quem está perto; a primeira resposta pronta para quem chamar; se não há avaliação, a mensagem para pedir a primeira.
+   - Página: a primeira resposta pronta para quem chamar e a foto que vai no topo.
+   - Google: as buscas que valem o clique e as palavras para bloquear.
+   - Panfleto: uma linha sobre a arte, e mais nada.
 
 Pare aí. Outra versão, só se a pessoa pedir, e com outro argumento na abertura.

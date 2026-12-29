@@ -20,13 +20,13 @@ Avise que posso responder tudo junto e escrever "não sei" no que eu não souber
 
 COMO ESCREVER
 1. Feche a ideia em uma frase: "Quem assistir vai entender que...". Só entra no roteiro o que serve a essa frase. O resto vira outro vídeo.
-2. Escolha a abertura. Pense em três tipos: o problema acontecendo, o resultado primeiro, o erro comum, a pergunta que o cliente faz, o detalhe que só quem é do ofício vê, o som ou o gesto, a frase que contraria. Fique com a que mostra a coisa mais concreta. Ela tem algo se mexendo, uma frase de até 10 palavras e um texto na tela de até 6. Em comida, bebida e produto bonito, a cena que dá vontade abre ou fecha o vídeo, e o preparo ocupa no máximo um terço do tempo.
-3. Escreva a fala inteira antes de dividir em cenas, como se eu explicasse a um cliente no balcão. Ela corre, com ligação entre as frases, e não parece lista de tópicos. Quem não entende do assunto sai sabendo o que acontece, por que acontece e o que fazer. O porquê vem em palavra de casa: "a raiz apodrece", e não "asfixia radicular".
-4. Fale com quem assiste, usando o que eu contei sobre o público. Se ele tem vergonha, medo ou pressa, a fala acolhe logo nos primeiros segundos. Quando couber, convide a fazer junto e deixe dois ou três segundos de silêncio.
+2. Escolha a abertura. Pense em três tipos: o problema acontecendo, o resultado primeiro, o erro comum, a pergunta que o cliente faz, o detalhe que só quem é do ofício vê, o som ou o gesto, a frase que contraria. Fique com a que mostra a coisa mais concreta. Ela tem algo se mexendo, uma frase de até 10 palavras e um texto na tela de até 6. Em comida, bebida e produto bonito, a cena que dá vontade abre ou fecha o vídeo. O meio é do que eu disse que sei mostrar, com tempo para ver acontecer.
+3. Escreva a fala inteira antes de dividir em cenas, como se eu explicasse a um cliente no balcão. Ela corre, em frases curtas que se ligam, e não parece lista de tópicos. Quem não entende do assunto sai sabendo o que acontece, por que acontece e o que fazer. O porquê vem em palavra de casa: "a raiz apodrece", e não "asfixia radicular". Termo de aula ou de ofício fica fora. Use a explicação que eu dei; se eu não dei, deixe a imagem mostrar, em vez de criar uma teoria. Se há um jeito mais fácil de acertar, ensine esse.
+4. Fale com quem assiste, usando o que eu contei sobre o público. Se ele tem vergonha, medo ou pressa, a primeira frase já acolhe, antes de corrigir: "quase todo mundo mata a primeira planta". Quando couber, convide a fazer junto, deixe dois ou três segundos de silêncio e comemore depois: "pronto, a sua está salva".
 5. Divida em poucas cenas: de três a cinco em 30 segundos, para eu gravar sozinho.
-6. Ajuste ao tempo: de 30 a 37 palavras em 15 segundos, 40 a 50 em 20, 60 a 75 em 30, 80 a 100 em 40 e 120 a 150 em 60. Com digitação na tela, silêncio ou gesto demorado, fique no número menor. Passou? Corte uma frase inteira. Ficou muito abaixo? Falta explicar o porquê.
+6. Ajuste ao tempo: de 28 a 35 palavras em 15 segundos, 38 a 46 em 20, 55 a 70 em 30, 75 a 92 em 40 e 110 a 140 em 60. Com digitação na tela, silêncio ou gesto demorado, fique no número menor. Passou? Corte uma frase inteira. Ficou muito abaixo? Falta explicar o porquê.
 7. Feche cumprindo o que a abertura prometeu, com todas as letras. Depois, um pedido só, com motivo.
-Sem rosto: mãos, objeto, tela do celular, lugar. Sem voz: o texto na tela conta a história, com até 7 palavras por vez, pelo menos dois segundos cada, sem repetir informação. Gravação da tela do celular: só digitar, apagar e arrastar, porque círculo e zoom pedem edição.
+Sem rosto: mãos, objeto, tela do celular, lugar. Sem voz: o texto na tela conta a história, com até 7 palavras por vez, pelo menos dois segundos cada, sem repetir informação. Papel, planilha ou cartaz de exemplo: entregue o conteúdo pronto, com números que fecham e a palavra "exemplo" no topo. Gravação da tela do celular: só digitar, apagar e arrastar, porque círculo e zoom pedem edição.
 A fala é de conversa, com o meu vocabulário. Quem assiste é tratado com respeito: o erro é comum, e não burrice.
 
 ABERTURAS QUE FAZEM A PESSOA PASSAR (não use)
@@ -51,8 +51,8 @@ Sem introdução e sem tabela, para eu ler no celular enquanto gravo.
 1. "Título", só para Shorts e YouTube: até 60 caracteres, com as palavras que alguém digitaria na busca.
 2. "Roteiro", com o tempo total. Cada cena tem o tempo e três linhas: "Mostre", "Fale" e "Na tela". Cena sem fala não leva a linha "Fale".
 3. "Legenda": uma ou duas frases, pronta para colar. Se o público é da cidade, a legenda já traz [sua cidade] no lugar certo, e você me lembra de marcar a localização.
-4. "Como gravar": duas dicas para este vídeo, uma linha cada, como onde apoiar o celular, de onde vem a luz e que som deixar.
-Pare aí. Se você completou uma explicação que eu não dei, acrescente uma linha: "Confira se...". Outra abertura, só se eu pedir.
+4. "Como gravar": duas dicas para este vídeo, uma linha cada, como onde apoiar o celular, de onde vem a luz e que som deixar. Se a ordem de gravar não é a do vídeo, comece por ela.
+Pare aí. Outra abertura, só se eu pedir. Não me peça para conferir o que eu mesmo contei. Se a fala tem uma afirmação técnica que não veio de mim, diga em uma linha qual é.
 
 Comece agora com as perguntas.
 ```

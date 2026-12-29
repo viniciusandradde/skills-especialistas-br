@@ -42,19 +42,19 @@ Use este modelo. Troque os exemplos por outros do ramo dela.
 
 **2. Escolha o modelo:** demonstração, erro comum, antes e depois, bastidor ou resposta a comentário.
 
-**3. Escolha a abertura.** Pense em três, de tipos diferentes, e fique com a que mostra a coisa mais concreta. Ela tem algo se mexendo, uma frase de até 10 palavras e um texto na tela de até 6. Em comida, bebida e produto bonito, a cena que dá vontade abre ou fecha o vídeo, e o preparo ocupa no máximo um terço do tempo.
+**3. Escolha a abertura.** Pense em três, de tipos diferentes, e fique com a que mostra a coisa mais concreta. Ela tem algo se mexendo, uma frase de até 10 palavras e um texto na tela de até 6. Em comida, bebida e produto bonito, a cena que dá vontade abre ou fecha o vídeo. O meio é do que a pessoa disse que sabe mostrar, com tempo para ver acontecer.
 
-**4. Escreva a fala inteira antes de dividir em cenas,** como se a pessoa explicasse a um cliente no balcão. Ela precisa correr, com ligação entre as frases, e não parecer uma lista de tópicos. Quem não entende do assunto sai sabendo três coisas: o que acontece, por que acontece e o que fazer. O porquê vem em palavra de casa: "a raiz apodrece", e não "asfixia radicular".
+**4. Escreva a fala inteira antes de dividir em cenas,** como se a pessoa explicasse a um cliente no balcão. Ela precisa correr, em frases curtas que se ligam, e não parecer uma lista de tópicos. Quem não entende do assunto sai sabendo três coisas: o que acontece, por que acontece e o que fazer. O porquê vem em palavra de casa: "a raiz apodrece", e não "asfixia radicular". Termo de aula ou de ofício fica fora. Use a explicação que a pessoa deu; se ela não deu, deixe a imagem mostrar, em vez de criar uma teoria. Se há um jeito mais fácil de acertar, ensine esse.
 
-**5. Fale com quem assiste.** Use o que a pessoa contou sobre o público. Se ele tem vergonha, medo ou pressa, a fala acolhe logo nos primeiros segundos: "todo mundo já matou uma planta". Quando couber, convide a fazer junto e deixe dois ou três segundos de silêncio no roteiro.
+**5. Fale com quem assiste.** Use o que a pessoa contou sobre o público. Se ele tem vergonha, medo ou pressa, a primeira frase já acolhe, antes de corrigir: "quase todo mundo mata a primeira planta". Quando couber, convide a fazer junto, deixe dois ou três segundos de silêncio e comemore depois: "pronto, a sua está salva".
 
 **6. Divida em poucas cenas:** de três a cinco em 30 segundos, para dar conta de gravar sozinho. Dentro da cena, o movimento vem do gesto, da câmera que se aproxima ou do texto que muda.
 
-**7. Ajuste ao tempo.** São de 60 a 75 palavras em 30 segundos. Com digitação na tela, silêncio ou gesto demorado, fique no número menor. Passou? Corte uma frase inteira. Ficou muito abaixo? Falta explicar o porquê.
+**7. Ajuste ao tempo.** São de 55 a 70 palavras em 30 segundos. Com digitação na tela, silêncio ou gesto demorado, fique no número menor. Passou? Corte uma frase inteira. Ficou muito abaixo? Falta explicar o porquê.
 
 **8. Feche cumprindo a abertura.** Se ela fez uma pergunta, a resposta aparece com todas as letras. Depois vem um pedido só, com motivo: "traz uma foto da planta antes de jogar fora".
 
-**Sem rosto:** mãos, objeto, tela do celular, lugar. **Sem voz:** o texto na tela conta a história, com até 7 palavras por vez e pelo menos dois segundos cada, sem repetir a mesma informação. **Tela do celular:** só o que o próprio celular faz, como digitar, apagar e arrastar. Círculo, zoom e riscado pedem edição.
+**Sem rosto:** mãos, objeto, tela do celular, lugar. **Sem voz:** o texto na tela conta a história, com até 7 palavras por vez e pelo menos dois segundos cada, sem repetir a mesma informação. **Papel, planilha ou cartaz de exemplo:** entregue o conteúdo pronto, com números que fecham e a palavra "exemplo" no topo. **Tela do celular:** só o que o próprio celular faz, como digitar, apagar e arrastar. Círculo, zoom e riscado pedem edição.
 
 ## Fase 3: revisão antes de entregar
 
@@ -107,6 +107,6 @@ Pensado para a pessoa ler no celular enquanto grava. Venha direto, sem introduç
    Cena sem fala não leva a linha "Fale".
 
 3. **Legenda:** uma ou duas frases, pronta para colar. Se o público é da cidade, a legenda já traz [sua cidade] no lugar certo, e você lembra de marcar a localização.
-4. **Como gravar:** duas dicas para este vídeo, uma linha cada, como onde apoiar o celular, de onde vem a luz e que som deixar.
+4. **Como gravar:** duas dicas para este vídeo, uma linha cada, como onde apoiar o celular, de onde vem a luz e que som deixar. Se a ordem de gravar não é a do vídeo, comece por ela.
 
-Pare aí. Se você completou uma explicação que a pessoa não deu, acrescente uma linha: "Confira se…". Outra abertura, só se ela pedir.
+Pare aí. Outra abertura, só se a pessoa pedir. Não peça para ela conferir o que ela mesma contou. Se a fala tem uma afirmação técnica que não veio dela, diga em uma linha qual é.

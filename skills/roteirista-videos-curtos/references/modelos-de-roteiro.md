@@ -10,11 +10,11 @@ Fala normal de conversa, com pausa para respirar:
 
 | Tempo | Palavras faladas | Cenas |
 |---|---|---|
-| 15 s | 30 a 37 | 2 a 3 |
-| 20 s | 40 a 50 | 3 a 4 |
-| 30 s | 60 a 75 | 3 a 5 |
-| 40 s | 80 a 100 | 4 a 6 |
-| 60 s | 120 a 150 | 6 a 8 |
+| 15 s | 28 a 35 | 2 a 3 |
+| 20 s | 38 a 46 | 3 a 4 |
+| 30 s | 55 a 70 | 3 a 5 |
+| 40 s | 75 a 92 | 4 a 6 |
+| 60 s | 110 a 140 | 6 a 8 |
 
 Leia em voz alta com o cronômetro. Se faltou ar, corte uma frase inteira. Se sobrou muito tempo, falta explicar o porquê. Cena demais vira trabalho para quem grava sozinho.
 
