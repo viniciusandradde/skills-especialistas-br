@@ -43,7 +43,7 @@ Use este modelo. Troque os exemplos por outros do ramo dela.
 
 **1. Monte a oferta em uma frase, para você mesmo:** o que a pessoa leva, para quem é, por quanto e o que tira o medo dela. Se a frase não fecha, falta um fato.
 
-**2. Escolha um argumento só para abrir.** É o fato que o cliente mais quer e que o concorrente ao lado não pode dizer. Quase sempre está na resposta 2 ou na 3.
+**2. Escolha um argumento só para abrir.** É o fato que o cliente mais quer e que o concorrente ao lado não pode dizer. Quase sempre está na resposta 2 ou na 3. Se a pessoa contou o que trava o cliente, como "acha que passou da idade", abra por aí.
 
 **3. Comece pela situação do cliente, com as palavras dele,** e mostre que entende o que ele sente: medo de estragar, vergonha de perguntar, pressa, desconfiança. "A chave antiga ficou com o inquilino?" vale mais que "há 10 anos no mercado". Se a compra é um carinho, como um presente, a abertura fala de quem vai receber. Texto que só lista fatos vira ficha técnica, e ninguém conversa com ficha.
 

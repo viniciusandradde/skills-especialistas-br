@@ -4,7 +4,7 @@ Copie um texto, cole no chat e a IA passa a trabalhar como um especialista em ve
 
 Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece é "habilidade". As deste projeto foram pensadas para quem atende no WhatsApp, recebe por Pix, grava vídeo com o celular, dá aula ou cuida do próprio negócio.
 
-> **Duas das 11 já estão prontas.** As outras saem de duas em duas, e cada uma só entra depois de testada. Abaixo do nome aparece a situação: pronta, próxima ou na fila. Enquanto uma skill não fica pronta, o nome dela leva à ficha com o que ela vai perguntar e entregar.
+> **Quatro das 11 já estão prontas.** As outras saem de duas em duas, e cada uma só entra depois de testada. Abaixo do nome aparece a situação: pronta, próxima ou na fila. Enquanto uma skill não fica pronta, o nome dela leva à ficha com o que ela vai perguntar e entregar.
 
 ## Escolha a sua
 
@@ -12,7 +12,7 @@ Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece 
 
 | Skill | Quando usar e para quem serve |
 |---|---|
-| [copywriter-ofertas](docs/plano-do-catalogo.md#copywriter-ofertas)<br>Próxima | Você precisa vender em um texto: página, anúncio, bio ou panfleto.<br>*Para pequenos negócios, autônomos e profissionais de marketing.* |
+| [copywriter-ofertas](skills/copywriter-ofertas/USO-NO-CHAT.md)<br>**Pronta** | Você precisa vender em um texto: página, anúncio, bio ou panfleto.<br>*Para pequenos negócios, autônomos e profissionais de marketing.* |
 | [atendimento-vendas-whatsapp](skills/atendimento-vendas-whatsapp/USO-NO-CHAT.md)<br>**Pronta** | O cliente perguntou o preço e sumiu, achou caro ou ficou de pensar.<br>*Para lojas, prestadores de serviço, clínicas e vendedores.* |
 | [analista-trafego-pago](docs/plano-do-catalogo.md#analista-trafego-pago)<br>Na fila | Você paga anúncio e não sabe se está dando retorno.<br>*Para quem anuncia no Instagram, no Facebook ou no Google.* |
 | [seo-negocios-locais](docs/plano-do-catalogo.md#seo-negocios-locais)<br>Na fila | Ninguém da sua cidade acha o seu negócio no Google.<br>*Para comércio, serviços e consultórios de bairro.* |
@@ -21,7 +21,7 @@ Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece 
 
 | Skill | Quando usar e para quem serve |
 |---|---|
-| [roteirista-videos-curtos](docs/plano-do-catalogo.md#roteirista-videos-curtos)<br>Próxima | Você tem a ideia do vídeo e trava na hora de gravar.<br>*Para quem publica Reels, TikTok ou Shorts.* |
+| [roteirista-videos-curtos](skills/roteirista-videos-curtos/USO-NO-CHAT.md)<br>**Pronta** | Você tem a ideia do vídeo e trava na hora de gravar.<br>*Para quem publica Reels, TikTok ou Shorts.* |
 | [estrategista-youtube](docs/plano-do-catalogo.md#estrategista-youtube)<br>Na fila | O vídeo aparece para muita gente e quase ninguém clica.<br>*Para criadores, professores e empresas com canal.* |
 | [humanizador-ptbr](skills/humanizador-ptbr/USO-NO-CHAT.md)<br>**Pronta** | O texto ficou com cara de robô.<br>*Para quem usa IA para escrever post, e-mail, proposta ou artigo.* |
 
@@ -29,8 +29,8 @@ Cada texto desses se chama **skill**. No Claude e no Gemini, o nome que aparece 
 
 | Skill | Quando usar e para quem serve |
 |---|---|
-| [cfo-de-bolso](docs/plano-do-catalogo.md#cfo-de-bolso)<br>Na fila | Você vende bem e não vê a cor do dinheiro.<br>*Para MEI, autônomos e pequenas empresas.* |
-| [estrategista-apresentacoes](docs/plano-do-catalogo.md#estrategista-apresentacoes)<br>Na fila | A reunião está marcada e as ideias ainda estão soltas.<br>*Para gestores, consultores e quem vende por proposta.* |
+| [cfo-de-bolso](docs/plano-do-catalogo.md#cfo-de-bolso)<br>Próxima | Você vende bem e não vê a cor do dinheiro.<br>*Para MEI, autônomos e pequenas empresas.* |
+| [estrategista-apresentacoes](docs/plano-do-catalogo.md#estrategista-apresentacoes)<br>Próxima | A reunião está marcada e as ideias ainda estão soltas.<br>*Para gestores, consultores e quem vende por proposta.* |
 
 ### Produtividade e aprendizado
 
@@ -59,6 +59,8 @@ Serve para conta pessoal. No Claude, vale também a gratuita. A instalação é 
 |---|---|
 | humanizador-ptbr | [baixar](https://github.com/viniciusandradde/skills-especialistas-br/releases/latest/download/humanizador-ptbr.zip) |
 | atendimento-vendas-whatsapp | [baixar](https://github.com/viniciusandradde/skills-especialistas-br/releases/latest/download/atendimento-vendas-whatsapp.zip) |
+| copywriter-ofertas | [baixar](https://github.com/viniciusandradde/skills-especialistas-br/releases/latest/download/copywriter-ofertas.zip) |
+| roteirista-videos-curtos | [baixar](https://github.com/viniciusandradde/skills-especialistas-br/releases/latest/download/roteirista-videos-curtos.zip) |
 
 **No Claude**
 

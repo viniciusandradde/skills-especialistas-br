@@ -2,7 +2,7 @@
 
 As empresas são fictícias. Use a estrutura e troque todos os fatos.
 
-**Neste arquivo:** bio do Instagram · legenda de oferta e anúncio no Instagram ou no Facebook · anúncio no Google · página de vendas · panfleto e cartaz · mensagem de divulgação · descrição de produto
+**Neste arquivo:** bio do Instagram · legenda de oferta e anúncio no Instagram ou no Facebook · anúncio no Google · página de vendas · panfleto e cartaz · status e mensagem do WhatsApp · descrição de produto
 
 ## Bio do Instagram
 
@@ -107,6 +107,21 @@ Cada fato aparece uma vez. Pule o bloco para o qual não há fato. Página curta
 > Telha de barro e fibrocimento. Visita por R$ 60, que entra no serviço. Você aprova o valor antes.
 
 O telefone vai grande, na arte. Sem foto boa, a arte é só de letras: fundo de uma cor, a frase e o número bem grandes. Não acrescente outras dicas de venda.
+
+## Status do WhatsApp
+
+**Tamanho:** até 50 palavras, em linhas curtas, com uma informação em cada uma. A pessoa lê em poucos segundos.
+
+> Vai viajar? Ele fica aqui.
+>
+> Diária: R$ 90
+> Dois passeios por dia
+> Foto todo dia no seu WhatsApp
+>
+> Responda este status com a data.
+
+- Um asterisco de cada lado deixa a palavra em negrito.
+- Sem foto boa, poste como status de texto, com fundo de cor forte.
 
 ## Mensagem de divulgação
 

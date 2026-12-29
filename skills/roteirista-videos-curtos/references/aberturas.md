@@ -28,10 +28,10 @@ Mostra o fim e volta para o começo.
 
 ### 3. O erro que todo mundo comete
 
-Funciona quando a pessoa se reconhece sem se sentir burra.
+Funciona quando a pessoa se reconhece sem se sentir burra. Fale com "você" e na situação, e nunca "todo aluno meu erra".
 
 - **Mostre:** a mão guarda o violão encostado na parede da janela.
-- **Fale:** "Quase todo aluno meu guarda o violão assim."
+- **Fale:** "O seu violão também fica do lado da janela?"
 - **Na tela:** O sol entorta o braço
 - **Não use** com tom de bronca.
 

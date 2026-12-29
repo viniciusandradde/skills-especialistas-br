@@ -52,23 +52,23 @@ Na tela: Salve este vídeo
 
 ## 2. Erro comum
 
-Para ensinar uma coisa só. Ordem: o erro · por que acontece · o jeito certo · pedido.
+Para ensinar uma coisa só. Ordem: a situação que a pessoa reconhece · por que acontece · o que piora · o que fazer · pedido.
 
 **O violão perto da janela · 30 s**
 
 **0 a 4 s**
 Mostre: a mão encosta o violão na parede, ao lado da janela.
-Fale: "Quase todo aluno meu guarda o violão assim."
+Fale: "O seu violão também fica do lado da janela?"
 Na tela: Perto da janela?
 
 **4 a 12 s**
 Mostre: o sol bate no braço do violão.
-Fale: "O sol esquenta a madeira, o braço entorta e a corda fica alta. Aí dói para apertar."
+Fale: "Quase todo mundo guarda assim. Só que o sol esquenta a madeira, o braço entorta e a corda fica alta."
 Na tela: Sol entorta o braço
 
 **12 a 20 s**
 Mostre: a régua encostada no braço torto, contra a luz.
-Fale: "A pessoa acha que não leva jeito. E é o violão."
+Fale: "Aí dói para apertar, e a pessoa acha que não leva jeito. E é o violão."
 Na tela: Não é você
 
 **20 a 30 s**

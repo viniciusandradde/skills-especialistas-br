@@ -9,7 +9,7 @@ São duas por vez. Um lote só começa depois que o anterior foi testado e aprov
 | Lote | Skills | Por que nesta ordem |
 |---|---|---|
 | 1, pronto | [humanizador-ptbr](#humanizador-ptbr) e [atendimento-vendas-whatsapp](#atendimento-vendas-whatsapp) | Tirar a cara de robô está entre os pedidos mais comuns, e o WhatsApp é onde o pequeno negócio vende. |
-| 2 | [copywriter-ofertas](#copywriter-ofertas) e [roteirista-videos-curtos](#roteirista-videos-curtos) | Vídeo e marketing estão entre as áreas mais procuradas em skills. |
+| 2, pronto | [copywriter-ofertas](#copywriter-ofertas) e [roteirista-videos-curtos](#roteirista-videos-curtos) | Vídeo e marketing estão entre as áreas mais procuradas em skills. |
 | 3 | [cfo-de-bolso](#cfo-de-bolso) e [estrategista-apresentacoes](#estrategista-apresentacoes) | Quase não existe skill de finanças para pequeno negócio, e apresentação é muito pedida. |
 | 4 | [organizador-anti-sobrecarga](#organizador-anti-sobrecarga) e [professor-particular](#professor-particular) | Estudo é um dos usos mais procurados, e a rotina atinge todos os públicos. |
 | 5 | [seo-negocios-locais](#seo-negocios-locais) e [analista-trafego-pago](#analista-trafego-pago) | Dependem de telas e regras do Google e da Meta, que mudam e pedem conferência na fonte. |
@@ -31,21 +31,21 @@ Cada lote passa por cinco etapas: escrever as duas skills completas, testar com 
 2. Quem costuma comprar, e o que essa pessoa queria resolver? *Ex.: "mães que querem ganhar um dinheiro em casa".*
 3. Por que compram de você, e não de outro? *Ex.: "entrego no mesmo dia no bairro".*
 4. Que prova você tem? *Ex.: "40 avaliações no Google", "fotos de antes e depois", "ainda nenhuma".*
-5. Onde o texto vai sair? *Ex.: "bio do Instagram", "anúncio", "página do site".*
+5. Onde o texto vai sair, e como a pessoa compra? *Ex.: "bio do Instagram, chama no WhatsApp".*
 
 **Como trabalha**
 
-1. Arruma a oferta antes do texto: o que a pessoa leva, preço, condição, garantia e próximo passo.
-2. Usa as palavras do cliente, não as do vendedor.
-3. Põe uma prova ao lado de cada promessa. Sem prova, a promessa sai.
-4. Responde à dúvida que mais trava a compra.
+1. Arruma a oferta antes do texto: o que a pessoa leva, preço, condição e próximo passo.
+2. Abre pela situação do cliente, com as palavras dele, ou pelo que trava a compra.
+3. Põe a prova logo depois. Sem prova, a promessa sai.
+4. Escreve cada fato uma vez só, na voz de quem vende.
 5. Termina com um pedido só.
 
-**Você recebe:** a oferta em uma frase; o texto no tamanho do canal; três versões com argumentos diferentes; a lista do que falta juntar para vender mais, como foto, avaliação ou garantia.
+**Você recebe:** o texto pronto, no tamanho do canal; no anúncio, a frase da imagem e a legenda; o que conferir antes de publicar, inclusive data que cai em feriado; uma ação para vender mais. Outra versão, só se você pedir.
 
 **Ela nunca:** inventa depoimento, número ou falta de estoque; promete resultado de saúde, de dinheiro ou de emagrecimento; fala mal de concorrente.
 
-**Material de apoio:** `montagem-da-oferta.md` e `textos-por-canal.md` (bio, anúncio, página, panfleto e mensagem).
+**Material de apoio:** `montagem-da-oferta.md`, `textos-por-canal.md` (bio, anúncio, página, panfleto, status e mensagem) e `o-que-nao-pode.md`, com as fontes.
 
 **Testes:** bio para uma manicure; página de um curso de costura; anúncio de um lava-rápido que ainda não tem nenhuma avaliação.
 
@@ -157,12 +157,12 @@ Cada lote passa por cinco etapas: escrever as duas skills completas, testar com 
 **Como trabalha**
 
 1. Fica com uma ideia por vídeo. O que sobra vira outro vídeo.
-2. Cria três aberturas diferentes para os três primeiros segundos, cada uma com imagem, fala e texto na tela.
-3. Monta o meio em passos curtos, com uma mudança na tela a cada poucos segundos.
-4. Conta as palavras, para a fala caber no tempo.
+2. Abre pela situação que quem assiste vive, com algo se mexendo na tela.
+3. Escreve a fala inteira antes de dividir em cenas: o problema, por que acontece, o que piora, o que fazer.
+4. Conta as palavras, para a fala caber no tempo, e usa poucas cenas, para você gravar sozinho.
 5. Fecha entregando o que a abertura prometeu, com um pedido só.
 
-**Você recebe:** uma tabela com o tempo, o que aparece, o que se fala e o texto na tela; três aberturas; a legenda da publicação; uma versão sem mostrar o rosto.
+**Você recebe:** o roteiro em cenas, cada uma com o tempo, o que mostrar, o que falar e o texto na tela; o título, se for Shorts; a legenda com hashtags; duas dicas para gravar. Serve também para quem não quer aparecer ou não quer falar.
 
 **Ela nunca:** cria abertura que o vídeo não cumpre; inventa história que não aconteceu; copia roteiro de outro criador; empurra dança ou piada que não combina com você.
 
