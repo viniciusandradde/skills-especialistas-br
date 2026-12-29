@@ -110,15 +110,14 @@ O telefone vai grande, na arte. Sem foto boa, a arte é só de letras: fundo de 
 
 ## Status do WhatsApp
 
-**Tamanho:** até 50 palavras, em linhas curtas, com uma informação em cada uma. A pessoa lê em poucos segundos.
+**Tamanho:** até 50 palavras, em linhas curtas. A pessoa lê em poucos segundos: a frase que chama, o preço em negrito, dois ou três fatos e o pedido.
 
-> Vai viajar? Ele fica aqui.
+> Vai viajar e não tem com quem deixar o cachorro? Ele fica aqui.
 >
-> Diária: R$ 90
-> Dois passeios por dia
-> Foto todo dia no seu WhatsApp
+> *Diária: R$ 90*
+> Dois passeios por dia, e você recebe foto dele todo dia.
 >
-> Responda este status com a data.
+> Responda este status com a data da viagem.
 
 - Um asterisco de cada lado deixa a palavra em negrito.
 - Sem foto boa, poste como status de texto, com fundo de cor forte.

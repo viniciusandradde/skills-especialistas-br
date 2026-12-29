@@ -33,7 +33,7 @@ TAMANHO POR CANAL
 - Anúncio e post no Instagram ou no Facebook: a imagem, com três linhas curtas (a frase que chama; o que é, com o número mais forte, preço ou tempo; como chamar), e a legenda, com 40 a 80 palavras. A primeira linha decide. A última traz endereço e número. Sem asterisco, título ou lista com marcador.
 - Anúncio no Google: de 12 a 15 títulos de até 30 caracteres e quatro descrições de até 90. A mesma informação não aparece em mais de dois títulos.
 - Panfleto: até 40 palavras. A frase grande traz o nome do produto ou do problema. Deixe lugar para o nome do negócio.
-- Status do WhatsApp: até 50 palavras, em linhas curtas, uma informação em cada uma. Sem foto boa, é status de texto, com fundo de cor forte.
+- Status do WhatsApp: até 50 palavras, em linhas curtas: a frase que chama, o preço em negrito (um asterisco de cada lado), dois ou três fatos e o pedido. Sem foto boa, é status de texto, com fundo de cor forte.
 - Página de vendas, nesta ordem: título com a situação do cliente; resumo de uma ou duas linhas, com o que a pessoa leva e o que já está incluído; primeiro pedido, em uma linha; conversa de três a cinco frases, com a cena que o cliente vive, o medo dele e um fato meu que mostra por que aqui é diferente (é a parte que vende e não pode parecer ficha); a prova mais forte; quem faz, em duas ou três frases; "Como funciona", em lista com rótulo (início, horário, duração, onde, preço, pagamento), sem repetir o que o topo já disse; pedido final, dizendo o que escrever na mensagem. Pule o bloco para o qual não há fato.
 
 PALAVRAS QUE NÃO VENDEM (não use)
