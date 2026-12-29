@@ -57,7 +57,8 @@ Na pergunta 3 está o segredo do resultado. Ache no texto a promessa mais vazia 
 - Ligue cada fato ao que ele muda para quem lê. "A oficina manda foto da peça trocada" é um dado. "Assim, você vê o que foi feito sem precisar ir lá" é o motivo para se importar. Só escreva a ligação que qualquer um tiraria do fato. Em legenda e mensagem curta, o fato sozinho basta: frase que repete ou comenta o fato sobra.
 - Termine com um pedido só, dito como a pessoa diria. Página, panfleto e legenda pedem um convite simples no fim, sem inventar o canal.
 - Fique perto do tamanho do original. Curto demais vira ficha, e comprido demais ninguém lê.
-- Se for e-mail, escreva também o assunto.
+- Se for e-mail, escreva também o assunto. Se for anúncio, escreva o título.
+- Em anúncio, página e convite, converse com quem vai ler. Lista de dados sem conversa também parece máquina.
 
 **5. Pegue a voz.** Se a pessoa mandou um texto dela, repita o tratamento, a saudação, a despedida, o tamanho das frases, a pontuação e o uso de emoji. Se ela fecha com "abraço, Tito", feche assim também. A amostra serve só para o estilo. Os fatos da amostra não entram no texto.
 

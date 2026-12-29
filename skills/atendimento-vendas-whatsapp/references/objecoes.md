@@ -17,7 +17,7 @@ Os exemplos são de empresas fictícias. Copie o jeito, nunca os fatos.
 
 **O que costuma significar:** ele não viu o que está incluído, ou o valor passou do que tinha em mente.
 
-**O que ajuda:** dizer o que o preço cobre. Se existir uma opção menor de verdade, oferecer.
+**O que ajuda:** ligar o preço ao que o cliente quer e dizer o que ele cobre. A opção menor, se existe de verdade, vem depois, quando ele insistir. Quem oferece o mais barato na primeira frase mostra que nem acredita no próprio preço.
 
 **Exemplo** (instalação de ar-condicionado por R$ 450, com suporte e até três metros de tubulação)
 

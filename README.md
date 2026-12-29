@@ -94,30 +94,30 @@ A IA responde na hora:
 
 > Oi, [nome]! Tudo bem? 😊
 >
-> Passando para saber se você conseguiu ver o orçamento de [produto/serviço] que te enviei. Ficou alguma dúvida ou tem algo que você queira ajustar?
+> Passando para saber se você conseguiu ver o orçamento de [produto/serviço] que te enviei. Se ficou alguma dúvida, ou se quiser ajustar algo no valor, no prazo ou na forma de pagamento, é só me falar que vejo as possibilidades.
 >
-> Se preferir deixar para outro momento, sem problema, é só me avisar.
+> E se não for o momento, sem problema! Me avisa só para eu me organizar por aqui. 🙏
 
-É educada, mas serve para qualquer empresa e ainda vem com partes para você completar.
+É educada, mas serve para qualquer empresa, vem com partes para completar e já oferece mexer no preço, que ninguém autorizou.
 
 ### Com a `atendimento-vendas-whatsapp`
 
-Ela pergunta antes. Quem responde aqui é o Paulo, que limpa sofás:
+Ela pergunta antes. Quem responde aqui é o Paulo, que lava cortinas:
 
 | A skill pergunta | O Paulo responde |
 |---|---|
-| O que você vende, e por quanto? | Limpeza de sofá em casa. O de três lugares sai por R$ 220. |
-| O que aconteceu até agora? | A Renata perguntou se mancha de café sai. Eu disse que sim, e que quanto antes limpar, melhor. Passei o preço e faz três dias que ela não responde. |
+| O que você vende, e qual foi o valor do orçamento? | Lavagem de cortina em casa. A da sala sai por R$ 180. |
+| O que aconteceu até agora? | A Renata perguntou se a cortina encolhe. Eu disse que não, porque lavo a seco e no próprio trilho. Passei o preço e faz três dias que ela não responde. |
 | O que você quer que ela faça agora? | Escolher o dia. |
-| O que você pode oferecer, e o que não pode? | Tenho quinta à tarde e sábado de manhã. Não dou desconto. |
+| O que você pode oferecer, e o que não pode? | Tenho terça à tarde e sexta de manhã. Não dou desconto, mas divido em duas vezes. |
 
 E então escreve:
 
-> Oi, Renata! Aqui é o Paulo, da limpeza de sofá. Sobre a mancha de café: quanto antes for limpa, melhor ela sai. Tenho quinta à tarde e sábado de manhã. Qual dos dois fica melhor para você?
+> Oi, Renata! É o Paulo. Você perguntou se a cortina encolhe: não encolhe, porque lavo a seco e no próprio trilho, aí na sua casa. Tenho terça à tarde ou sexta de manhã. Qual fica melhor para você?
 
-A mensagem retoma a dúvida da cliente, oferece dois horários e faz uma pergunta só. Tudo o que está nela veio das respostas do Paulo: nenhum desconto ou prazo foi inventado.
+Na mesma resposta vêm mais duas mensagens prontas: uma para "ficou caro" e a última, para encerrar sem insistir.
 
-*Paulo, Renata e a empresa são fictícios. O texto "sem a skill" é o começo de uma resposta real do Claude a esse pedido, em 29/12/2026. O texto "com a skill" foi escrito à mão e mostra o resultado que ela precisa alcançar. Quando a skill ficar pronta, entra aqui a resposta do teste.*
+*Paulo, Renata e a empresa são fictícios. As duas respostas são reais e sem retoque: Claude, em 29/12/2026, com o mesmo pedido.*
 
 ## É seguro?
 

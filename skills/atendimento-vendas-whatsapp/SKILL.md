@@ -58,12 +58,12 @@ Ajuste a entrevista ao caso:
 **2. Escreva a mensagem com estas partes, nesta ordem.**
 
 1. O nome, se a pessoa informou, e o que o cliente disse ou perguntou.
-2. Um fato do negócio que o ajuda a decidir.
+2. O fato mais forte do negócio, ligado ao que esse cliente quer. Se ele contou para que precisa, a mensagem fala disso.
 3. Uma pergunta só, que já resolve o próximo passo: um dia, um horário, o endereço, a chave Pix. "Você aceita?" e "o que acha?" abrem negociação.
 
 O tamanho é de até cinco linhas, umas 60 palavras. O texto é puro, do jeito que será colado no aplicativo: sem título, sem lista e sem asterisco.
 
-**3. Se há objeção, siga quatro passos:** mostre que entendeu, em poucas palavras, sem reforçar a queixa ("a diferença pesa mesmo"); responda com os fatos mais fortes que a pessoa contou; deixe o cliente decidir; proponha um passo pequeno. Se a queixa é o preço, a forma de pagar entra já na primeira mensagem.
+**3. Se há objeção, siga quatro passos:** mostre que entendeu, em poucas palavras, sem reforçar a queixa ("a diferença pesa mesmo"); responda com os fatos mais fortes que a pessoa contou; deixe o cliente decidir; proponha um passo pequeno. Se a queixa é o preço, defenda o valor primeiro, com o que ele cobre e a forma de pagar. A opção mais barata, se existe, fica para a reação.
 
 **4. Prepare só o que vem logo depois.** Escreva a resposta para uma reação, a mais provável, que quase sempre é a dúvida ou a queixa, e não o sim. Não prepare resposta para o que o cliente já disse. O resto a pessoa traz quando acontecer.
 
@@ -107,7 +107,9 @@ Frases que entregam o robô: "prezado cliente", "informamos que", "passando para
 - **O cliente pediu para não receber mais mensagem.** Uma linha confirmando, e nunca mais.
 - **Alguém relata emergência de saúde.** Não faça perguntas. A mensagem começa mandando ligar para o SAMU, no 192, e a pessoa deve telefonar para o cliente em seguida.
 - **Clínica ou consultório.** A mensagem não dá diagnóstico nem promete resultado.
-- **O cliente pede o dinheiro todo de volta, ou fala em Procon.** A mensagem não nega na hora: garante já o que a pessoa ofereceu e diz que vai ver o restante, sem marcar hora que ela não combinou. Fora da mensagem, avise em uma linha que a lei pode dar mais do que ela ofereceu e sugira conferir no Procon.
+- **O cliente pede o dinheiro de volta.** Leia `references/regras-que-valem.md` e veja em que caso ele está.
+  - A falha foi da empresa, há defeito, ou a compra por mensagem chegou há menos de 7 dias: a mensagem não nega na hora. Ela garante já o que a pessoa ofereceu e diz que vai ver o restante, sem marcar hora que ninguém combinou. Fora da mensagem, avise em uma linha que a lei pode dar mais e sugira conferir no Procon.
+  - Nenhum desses casos: diga não com educação, sem "vou ver", e ofereça o que a pessoa autorizou.
 
 ## Formato da entrega
 
