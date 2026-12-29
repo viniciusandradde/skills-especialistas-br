@@ -22,7 +22,9 @@ As empresas são fictícias. Use a estrutura e troque todos os fatos.
 
 **Tamanho:** a primeira linha decide, porque o resto fica escondido atrás de "mais". O texto todo tem de 40 a 80 palavras.
 
-**Ordem:** situação do cliente · o que você oferece, com preço · prova ou jeito de fazer · dúvida respondida · um pedido.
+**Ordem:** situação do cliente · o que você oferece, com preço · prova ou jeito de fazer · dúvida respondida · onde fica · um pedido.
+
+**Na imagem:** uma frase de até 8 palavras, que se entende sem a legenda. "Vai viajar? Ele fica aqui."
 
 > Viaja no feriado e ninguém pode ficar com o cachorro?
 >
@@ -32,7 +34,7 @@ As empresas são fictícias. Use a estrutura e troque todos os fatos.
 
 - Nada de asterisco, título ou lista com marcador.
 - Uma ou duas hashtags que alguém procuraria, como o serviço e a cidade, só se a pessoa informou a cidade.
-- Para a imagem, sugira a frase da primeira linha. A foto é do trabalho de verdade.
+- A foto é do trabalho de verdade.
 
 ## Anúncio no Google
 
@@ -50,22 +52,28 @@ Entregue de seis a oito títulos e duas descrições, todos dentro do limite.
 
 É o único texto que pode ser longo. Cada bloco responde a uma pergunta, nesta ordem:
 
-1. **Título:** o que a pessoa leva, para quem é. Sem "transforme".
-2. **Resumo:** formato, duração, data e lugar, em duas linhas.
-3. **Para quem é:** a situação do cliente, com as palavras dele.
-4. **O que você leva:** a lista concreta.
-5. **Como funciona:** do primeiro contato ao fim.
-6. **Quem faz:** duas linhas.
-7. **Prova:** depoimento ou foto de verdade.
+1. **Título:** a situação do cliente ou o que ele leva. Sem "transforme".
+2. **Conversa:** duas ou três frases com quem vive aquilo. Diga o que ele sente e o que muda. É a parte que vende.
+3. **Prova:** o depoimento ou a foto mais forte, já aqui.
+4. **Primeiro pedido:** como falar com você.
+5. **O que você leva:** a lista concreta.
+6. **Como funciona:** formato, duração, data e lugar.
+7. **Quem faz:** duas linhas, em primeira pessoa.
 8. **Preço:** o valor, o que inclui e como pagar.
-9. **Dúvidas:** as duas ou três que mais travam.
-10. **O que fazer agora:** um pedido só, repetido depois do resumo e no fim.
+9. **Dúvidas:** só as que o texto ainda não respondeu.
+10. **Pedido final:** o mesmo, com o próximo passo.
 
-Pule o bloco para o qual não há fato. Página curta e verdadeira vende mais que página cheia de vento.
+Cada fato aparece uma vez. Pule o bloco para o qual não há fato. Página curta e verdadeira vende mais que página cheia de vento.
 
-> **Aprenda a nadar em piscina onde dá pé, mesmo que nunca tenha entrado em uma**
+> **Você nunca aprendeu a nadar e acha que passou da idade?**
 >
-> Aulas para adulto iniciante, duas vezes por semana, com no máximo quatro alunos. R$ 220 por mês.
+> Aqui todo mundo começa igual: em pé, na parte rasa, com a água na cintura. Ninguém vai pedir para você pular. Na primeira aula, você só põe o rosto na água, no seu tempo.
+>
+> "Fui com 58 anos e hoje atravesso a piscina." (Dalva, aluna)
+>
+> **Me chame no WhatsApp e venha ver uma aula.**
+>
+> **Como funciona:** duas aulas por semana, com no máximo quatro alunos, por R$ 220 ao mês.
 
 ## Panfleto e cartaz
 

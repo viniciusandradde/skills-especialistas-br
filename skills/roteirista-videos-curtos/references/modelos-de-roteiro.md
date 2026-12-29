@@ -10,15 +10,15 @@ Fala normal de conversa, com pausa para respirar:
 
 | Tempo | Palavras faladas | Cenas |
 |---|---|---|
-| 15 s | até 35 | 3 a 4 |
-| 20 s | até 45 | 4 a 5 |
-| 30 s | até 70 | 4 a 6 |
-| 40 s | até 90 | 5 a 7 |
-| 60 s | até 140 | 7 a 9 |
+| 15 s | 30 a 37 | 2 a 3 |
+| 20 s | 40 a 50 | 3 a 4 |
+| 30 s | 60 a 75 | 3 a 5 |
+| 40 s | 80 a 100 | 4 a 6 |
+| 60 s | 120 a 150 | 6 a 8 |
 
-Mais cenas do que isso viram trabalho para quem grava sozinho. Leia em voz alta com o cronômetro. Se faltou ar, corte uma frase inteira.
+Leia em voz alta com o cronômetro. Se faltou ar, corte uma frase inteira. Se sobrou muito tempo, falta explicar o porquê. Cena demais vira trabalho para quem grava sozinho.
 
-Vídeo sem fala: até 7 palavras por texto, e cada texto fica pelo menos dois segundos.
+Vídeo sem fala tem de 4 a 6 textos em 20 segundos, com até 7 palavras. Cada texto fica pelo menos dois segundos e traz uma informação nova.
 
 O Shorts aceita até três minutos ([Ajuda do YouTube](https://support.google.com/youtube/answer/15424877)). Caber não é motivo para usar tudo.
 
@@ -152,7 +152,7 @@ Na tela: Deixe a sua dúvida
 
 ## Antes de gravar
 
-- Celular em pé, na altura dos olhos ou bem perto das mãos. Limpe a lente.
+- Celular em pé, na altura dos olhos ou bem perto das mãos. Apoie em uma pilha de livros ou prenda na beira da mesa. Limpe a lente.
 - Luz da janela na frente, e não atrás.
 - Grave cada cena em separado, com dois segundos de sobra no começo e no fim.
 - Muita gente assiste sem som: a legenda da fala e o texto na tela contam a história sozinhos. Deixe o texto no meio, longe das bordas, onde ficam os botões do aplicativo.

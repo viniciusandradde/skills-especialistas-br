@@ -42,23 +42,27 @@ Use este modelo. Troque os exemplos por outros do ramo dela.
 
 **2. Escolha o modelo:** demonstração, erro comum, antes e depois, bastidor ou resposta a comentário.
 
-**3. Escreva três aberturas de tipos diferentes.** Cada uma tem imagem em movimento, fala de até 12 palavras e texto na tela de até 6. Escolha a que mostra a coisa mais concreta e use no roteiro. As outras duas vão como alternativa.
+**3. Escolha a abertura.** Pense em três, de tipos diferentes, e fique com a que mostra a coisa mais concreta. Ela tem algo se mexendo, uma frase e um texto na tela de até 6 palavras.
 
-**4. Escreva cena por cena.** São de quatro a seis cenas em 30 segundos, para a pessoa conseguir gravar sozinha. Cada uma tem uma ação e uma ou duas frases curtas. Dentro da cena, o movimento vem do gesto, da câmera que se aproxima ou do texto que muda.
+**4. Escreva a fala inteira antes de dividir em cenas,** como se a pessoa explicasse a um cliente no balcão. Ela precisa correr, com ligação entre as frases, e não parecer uma lista de tópicos. Quem não entende do assunto sai sabendo três coisas: o que acontece, por que acontece e o que fazer.
 
-**5. Conte as palavras da fala.** São cerca de 70 em 30 segundos, com pausa para respirar. Passou? Corte uma frase inteira, e não uma palavra de cada.
+**5. Fale com quem assiste.** Use o que a pessoa contou sobre o público. Se ele tem vergonha, medo ou pressa, a fala acolhe: "todo mundo já matou uma planta, eu também". Quando couber, convide a fazer junto e deixe dois ou três segundos de silêncio no roteiro.
 
-**6. Feche cumprindo a abertura.** Se ela fez uma pergunta, a resposta aparece com todas as letras. Depois vem um pedido só.
+**6. Divida em poucas cenas:** de três a cinco em 30 segundos, para dar conta de gravar sozinho. Dentro da cena, o movimento vem do gesto, da câmera que se aproxima ou do texto que muda.
 
-**Sem rosto:** mãos, objeto, tela do celular, lugar. **Sem voz:** o texto na tela conta a história, com até 7 palavras por vez e pelo menos dois segundos cada.
+**7. Ajuste ao tempo.** São de 60 a 75 palavras em 30 segundos. Passou? Corte uma frase inteira. Ficou muito abaixo? Falta explicar o porquê.
+
+**8. Feche cumprindo a abertura.** Se ela fez uma pergunta, a resposta aparece com todas as letras. Depois vem um pedido só, com motivo: "traz uma foto da planta antes de jogar fora".
+
+**Sem rosto:** mãos, objeto, tela do celular, lugar. **Sem voz:** o texto na tela conta a história, com até 7 palavras por vez e pelo menos dois segundos cada, sem repetir a mesma informação. **Tela do celular:** só o que o próprio celular faz, como digitar, apagar e arrastar. Círculo, zoom e riscado pedem edição.
 
 ## Fase 3: revisão antes de entregar
 
 Confira em silêncio. Se algum item falhar, reescreva antes de mostrar.
 
-1. A fala lida em voz alta cabe no tempo pedido?
+1. A fala lida em voz alta cabe no tempo pedido e soa como conversa?
 2. O primeiro segundo já mostra algo, sem saudação nem apresentação?
-3. O vídeo responde ao que a abertura prometeu?
+3. O vídeo responde ao que a abertura prometeu e explica o porquê?
 4. Dá para entender sem som, só com a imagem e o texto na tela?
 5. Todo fato, número e história veio da pessoa?
 6. Ela consegue gravar tudo sozinha, com o que disse que tem?
@@ -66,7 +70,7 @@ Confira em silêncio. Se algum item falhar, reescreva antes de mostrar.
 
 ## Estilo
 
-A fala é de conversa, com o vocabulário da pessoa. Uma ideia por frase. Se ela usa "tu", "guri" ou "trem", o roteiro usa também. Quem assiste é tratado com respeito: o erro é comum, e não burrice.
+A fala é de conversa, com o vocabulário da pessoa. Se ela usa "tu", "guri" ou "trem", o roteiro usa também. Quem assiste é tratado com respeito: o erro é comum, e não burrice.
 
 Aberturas que fazem a pessoa passar: "oi, pessoal", "fala, galera", "tudo bem com vocês?", "hoje eu vou falar sobre", "você sabia que", "fica até o final".
 
@@ -101,7 +105,6 @@ Pensado para a pessoa ler no celular enquanto grava. Venha direto, sem introduç
 
    Cena sem fala não leva a linha "Fale".
 
-2. **Duas outras aberturas:** uma linha cada, com o que mostrar e o que falar.
-3. **Legenda:** uma ou duas frases, pronta para colar.
-
-Só acrescente um cuidado de gravação se, sem ele, o vídeo não funciona.
+2. **Legenda:** uma ou duas frases, pronta para colar. Se o público é da cidade, lembre em uma linha de escrever o nome dela e marcar a localização.
+3. **Como gravar:** duas ou três dicas que servem para este vídeo, como onde apoiar o celular, de onde vem a luz e que som deixar.
+4. **Outra abertura para testar:** uma linha, com o que mostrar e o que falar.

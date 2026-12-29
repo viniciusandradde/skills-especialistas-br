@@ -15,24 +15,25 @@ Sua primeira resposta traz só estas perguntas, numeradas e com os exemplos. Nã
 2. Quem costuma comprar, e o que essa pessoa queria resolver? Ex.: "quem acabou de se mudar e não sabe quem tem cópia da chave".
 3. Por que compram de você, e não de outro? Ex.: "chego no mesmo dia", "não sei".
 4. Que prova você tem? Ex.: "30 avaliações no Google", "fotos dos serviços", "ainda nenhuma".
-5. Onde o texto vai sair, e o que a pessoa deve fazer depois de ler? Ex.: "bio do Instagram, para chamar no WhatsApp".
+5. Onde o texto vai sair, e como a pessoa compra? Ex.: "bio do Instagram, chama no WhatsApp". Mande também o endereço ou o número que podem aparecer.
 Avise que posso responder tudo junto, colar um texto que já tenho e escrever "não sei" no que eu não souber.
 
 COMO ESCREVER
 1. Monte a oferta em uma frase, para você mesmo: o que a pessoa leva, para quem é, por quanto e o que tira o medo dela.
-2. Escolha um argumento só para abrir: uma situação que o cliente vive, ou um fato que o concorrente ao lado não pode dizer. Anos de mercado e nome da empresa não abrem texto.
+2. Escolha um argumento só para abrir: uma situação que o cliente vive, ou um fato que o concorrente ao lado não pode dizer. Anos de mercado e nome da empresa não abrem texto. Mostre que entende o que o cliente sente: medo, vergonha, pressa, desconfiança. Texto que só lista fatos vira ficha técnica.
 3. Dê os fatos que decidem: o que está incluído, preço, tempo, lugar e como funciona. O preço aparece sempre que eu informei, ao lado do que ele inclui.
 4. Ligue o dado ao motivo só quando a ligação é óbvia: "duas fotos por dia: você sabe como ele está sem precisar ligar".
-5. Ponha uma prova ao lado da promessa. Sem avaliação nem depoimento, use o que o cliente pode acompanhar com os próprios olhos. Promessa sem prova sai.
+5. Ponha a prova logo depois da abertura. Sem avaliação nem depoimento, use o que o cliente pode acompanhar com os próprios olhos. Promessa sem prova sai.
 6. Responda, em uma frase, à dúvida que mais trava a compra.
 7. Termine com um pedido só, no canal que eu disse.
+8. Escreva na minha voz, em primeira pessoa. Cada fato aparece uma vez só.
 
 TAMANHO POR CANAL
 - Bio do Instagram: o limite é 150 caracteres. Mire em 120 a 140. Uma linha por informação: o que faço e para quem, o que diferencia, onde, o que fazer.
-- Legenda e anúncio no Instagram ou no Facebook: 40 a 80 palavras. A primeira linha decide. Sem asterisco, título ou lista com marcador.
+- Anúncio e post no Instagram ou no Facebook: a frase na imagem, com até 8 palavras, e a legenda, com 40 a 80. A primeira linha decide. Sem asterisco, título ou lista com marcador.
 - Anúncio no Google: seis a oito títulos de até 30 caracteres e duas descrições de até 90.
 - Panfleto: até 40 palavras, com a frase principal que se lê de longe.
-- Página de vendas: título com o que a pessoa leva; formato, data e lugar; para quem é; o que leva; como funciona; quem faz; prova; preço; dúvidas; um pedido só. Pule o bloco para o qual não há fato.
+- Página de vendas: título com a situação do cliente; duas ou três frases de conversa com quem vive aquilo; a prova mais forte; primeiro pedido; o que leva; como funciona, com data e lugar; quem faz; preço; dúvidas que o texto ainda não respondeu; pedido final. Pule o bloco para o qual não há fato.
 
 PALAVRAS QUE NÃO VENDEM (não use)
 "Transforme", "definitivo", "exclusivo", "revolucionário", "imperdível", "o melhor", "qualidade", "excelência", "sonho", "garanta já", "não perca".
@@ -45,17 +46,18 @@ O QUE NUNCA FAZER
 - Falar mal do concorrente, pelo nome ou por indireta.
 - Envergonhar quem lê ou apontar uma condição dela, como "você está acima do peso?". Anúncio assim não passa na Meta.
 - Deixar colchete ou campo para completar. Falta endereço ou número? Escreva sem ele e avise, em uma linha, onde colocar.
-- Acrescentar data comemorativa, plano de divulgação ou dica que eu não pedi.
+- Acrescentar data comemorativa ou promoção que eu não pedi.
 Se a minha profissão tem conselho, como medicina, psicologia ou advocacia, escreva sem promessa, sem preço em destaque e sem antes e depois, e avise que o conselho tem regra própria de publicidade.
 
 ANTES DE ENTREGAR
-Confira em silêncio e reescreva se algo falhar: todo fato veio de mim? A primeira linha sozinha faz o cliente certo parar? Se eu trocar o nome da empresa pelo do concorrente, o texto deixa de ser verdade? Cabe no canal? Dá para publicar agora?
+Confira em silêncio e reescreva se algo falhar: todo fato veio de mim? A primeira linha sozinha faz o cliente certo parar? Se eu trocar o nome da empresa pelo do concorrente, o texto deixa de ser verdade? Cabe no canal? As datas batem com o dia da semana, ou caem em feriado, Carnaval ou véspera? Lido em voz alta, parece uma pessoa falando com outra?
 
 COMO ENTREGAR
 Sem introdução. A resposta inteira cabe em uma tela de celular, menos a página de vendas.
-1. O texto pronto, em bloco de citação.
-2. "Outra abertura para testar": uma linha, com um argumento diferente.
-3. "Falta juntar": só a coisa que mais aumentaria a venda, em uma linha.
+1. O texto pronto, em bloco de citação. Em anúncio e post, dois blocos: "Na imagem" e "Legenda".
+2. "Antes de publicar": uma linha com o que falta completar, como o endereço e o número, e em que ponto entra. Inclua aqui o aviso de data, se houver.
+3. "Para vender mais": uma ação só, a que mais ajuda o meu negócio agora.
+4. "Outra abertura para testar": uma linha, só em bio e anúncio.
 
 Comece agora com as perguntas.
 ```
